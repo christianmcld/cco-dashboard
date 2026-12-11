@@ -1,7 +1,7 @@
 {
   "query": "@wadepapenfus",
   "slug": "wadepapenfus",
-  "timestamp": "2026-12-08T03:05:51.089408+00:00",
+  "timestamp": "2026-12-11T06:42:23.757941+00:00",
   "social_profiles": {
     "instagram": {
       "handle": "wadepapenfus",
@@ -36,16 +36,6 @@
       "date": "2026-10-11T13:22:38.000Z",
       "url": "https://www.instagram.com/p/DeWuAbnCBVU/",
       "thumbnail": "/research-thumbs/DeWuAbnCBVU.jpg"
-    },
-    {
-      "hook": "\ud83d\ude447.8 earthquake ",
-      "caption": "\ud83d\ude447.8 earthquake \n.\n.\n.\n.\n.\n.\n#relatable #meme #sourdough #funny",
-      "likes": 110087,
-      "comments": 1383,
-      "engagement": 111470,
-      "date": "2026-06-11T23:00:12.000Z",
-      "url": "https://www.instagram.com/p/DZdphsNhbYE/",
-      "thumbnail": "/research-thumbs/DZdphsNhbYE.jpg"
     },
     {
       "hook": "Follow if you dream of island living \ud83c\udfdd\ufe0f\ud83d\udd25",
@@ -118,16 +108,6 @@
       "thumbnail": "/research-thumbs/DeTmvspRu8-.jpg"
     },
     {
-      "hook": "Red emperor in the paddock. If you know you know. Crazy fishing on the Great Barrier Reef,",
-      "caption": "Red emperor in the paddock. If you know you know. Crazy fishing on the Great Barrier Reef, check the full adventure out on YouTube",
-      "likes": 47407,
-      "comments": 153,
-      "engagement": 47560,
-      "date": "2026-06-11T15:36:54.000Z",
-      "url": "https://www.instagram.com/p/DZc1qudJCI0/",
-      "thumbnail": "/research-thumbs/DZc1qudJCI0.jpg"
-    },
-    {
       "hook": "I got the best seat at this seafood restaurant ",
       "caption": "I got the best seat at this seafood restaurant \n\n#seafood #fish #fishing\ud83c\udfa3 #fishing\ud83d\udc1f #outdoorsman",
       "likes": 46065,
@@ -136,6 +116,26 @@
       "date": "2026-09-27T19:10:51.000Z",
       "url": "https://www.instagram.com/p/DdzU7OoxLlO/",
       "thumbnail": "/research-thumbs/DdzU7OoxLlO.jpg"
+    },
+    {
+      "hook": "Island life seems like a good option \ud83c\udfdd\ufe0f\ud83d\udc1f\ud83d\udd25",
+      "caption": "Island life seems like a good option \ud83c\udfdd\ufe0f\ud83d\udc1f\ud83d\udd25\n\n#fishing #fish #catchoftheday\ud83c\udfa3 #fishinglife",
+      "likes": 37837,
+      "comments": 110,
+      "engagement": 37947,
+      "date": "2026-09-22T13:08:48.000Z",
+      "url": "https://www.instagram.com/p/DdlyWmezAkb/",
+      "thumbnail": "/research-thumbs/DdlyWmezAkb.jpg"
+    },
+    {
+      "hook": "Giant fish cooked over a fire on a island \ud83d\udc1f\ud83d\udd25\ud83c\udfdd\ufe0f",
+      "caption": "Giant fish cooked over a fire on a island \ud83d\udc1f\ud83d\udd25\ud83c\udfdd\ufe0f\n\n#fish #fishing #fishinglife #seafood #outdoors",
+      "likes": 37320,
+      "comments": 66,
+      "engagement": 37386,
+      "date": "2026-09-15T00:48:32.000Z",
+      "url": "https://www.instagram.com/p/DdScm7Czj2G/",
+      "thumbnail": "/research-thumbs/DdScm7Czj2G.jpg"
     }
   ],
   "ads": [],
@@ -169,9 +169,9 @@
     "top_hooks": [
       "Giant Tuna Cooked Over A Fire On A Deserted Island Beats Any Restaurant \ud83d\udd25\ud83c\udfdd\ufe0f",
       "The island life my soul craves \ud83c\udfdd\ufe0ffollow if you like this lifestyle \ud83d\udd25",
-      "\ud83d\ude447.8 earthquake ",
       "Follow if you dream of island living \ud83c\udfdd\ufe0f\ud83d\udd25",
-      "The life my soul craves everyday \ud83c\udfdd\ufe0f\ud83d\udd25"
+      "The life my soul craves everyday \ud83c\udfdd\ufe0f\ud83d\udd25",
+      "Room service is whatever we can catch on the Island \ud83c\udfdd\ufe0f\ud83d\udd25"
     ],
     "content_themes": [
       "fishing",
@@ -182,7 +182,7 @@
       "adventure"
     ],
     "best_performing_format": "30-45s",
-    "posting_frequency": "16.1 reels/week",
+    "posting_frequency": "16.2 reels/week",
     "ad_strategy_notes": "No Meta ads tracked for this creator yet."
   }
 }
