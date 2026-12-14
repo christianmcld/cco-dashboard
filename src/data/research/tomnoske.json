@@ -1,7 +1,7 @@
 {
   "query": "@tomnoske",
   "slug": "tomnoske",
-  "timestamp": "2026-12-11T06:42:21.426549+00:00",
+  "timestamp": "2026-12-14T04:23:02.022248+00:00",
   "social_profiles": {
     "instagram": {
       "handle": "tomnoske",
@@ -36,16 +36,6 @@
       "date": "2026-09-23T15:00:34.000Z",
       "url": "https://www.instagram.com/p/DdolTojhkoB/",
       "thumbnail": "/research-thumbs/DdolTojhkoB.jpg"
-    },
-    {
-      "hook": "In case any of you are looking to get yourselves something special \ud83e\udee1",
-      "caption": "In case any of you are looking to get yourselves something special \ud83e\udee1",
-      "likes": 2578,
-      "comments": 36,
-      "engagement": 2614,
-      "date": "2026-06-15T11:17:32.000Z",
-      "url": "https://www.instagram.com/p/DZmr8NhTKk4/",
-      "thumbnail": "/research-thumbs/DZmr8NhTKk4.jpg"
     },
     {
       "hook": "I paid $20,000 for this photo",
@@ -136,6 +126,16 @@
       "date": "2026-06-25T07:01:24.000Z",
       "url": "https://www.instagram.com/p/DZ_-2o4RuJG/",
       "thumbnail": ""
+    },
+    {
+      "hook": "This advice isn\u2019t for everyone, but for those of you who grew up like I did, and have made",
+      "caption": "This advice isn\u2019t for everyone, but for those of you who grew up like I did, and have made a bit of money; maybe go spend some of it.",
+      "likes": 759,
+      "comments": 37,
+      "engagement": 796,
+      "date": "2026-07-02T23:05:56.000Z",
+      "url": "https://www.instagram.com/p/DaTtp9KztpN/",
+      "thumbnail": ""
     }
   ],
   "ads": [],
@@ -169,9 +169,9 @@
     "top_hooks": [
       "Don\u2019t feel bad if chasing your dreams actually requires work.",
       "It\u2019s 2.5 hours after lunch",
-      "In case any of you are looking to get yourselves something special \ud83e\udee1",
       "I paid $20,000 for this photo",
-      "Married my best friend \ud83e\udd0d"
+      "Married my best friend \ud83e\udd0d",
+      "You\u2019re on the right path, you just haven\u2019t been on it long enough yet"
     ],
     "content_themes": [
       "business",
