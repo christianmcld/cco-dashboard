@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-22T20:02:47.704328+00:00",
+  "generated_at": "2026-12-25T19:27:43.686149+00:00",
   "trending": {
     "topics": [
       {
-        "name": "Buying Back Your Time As a Solopreneur",
+        "name": "Buying Back Your Time As A Solopreneur",
+        "heat_score": {
+          "total": 96,
+          "engagement": 98,
+          "velocity": 94
+        },
+        "details": [
+          "**What is happening:** Founders are actively moving away from raw hustle metrics, focusing instead on delegating lower-level operations to reclaim personal hours.",
+          "**Why is it matters:** This directly mirrors the core philosophy of FieldWork, validating modules centered around designing a business that serves your life rather than consuming it."
+        ]
+      },
+      {
+        "name": "AI-Powered Business Automation Without Complexity",
         "heat_score": {
           "total": 94,
           "engagement": 95,
           "velocity": 93
         },
         "details": [
-          "**What is happening:** Founders are moving away from measuring success by hours worked, actively calculating their hourly rate to delegate, automate, or eliminate low-leverage tasks.",
-          "**Why it matters:** FieldWork content must center heavily on operational liberation, giving creators practical frameworks to reclaim control over their calendars."
+          "**What is happening:** Solopreneurs are cutting out software bloat and utilizing lean AI stacks to automate repeatable tasks like customer onboarding and content workflows.",
+          "**Why is it matters:** FieldWork content needs practical blueprints showing how AI can compress a 40-hour operational week into a streamlined digital engine."
         ]
       },
       {
-        "name": "AI Automation Stacks for Lean Operations",
+        "name": "The Anti-Hustle Lifestyle Business Movement",
         "heat_score": {
           "total": 91,
-          "engagement": 96,
-          "velocity": 92
+          "engagement": 92,
+          "velocity": 90
         },
         "details": [
-          "**What is happening:** Solopreneurs are swapping bloated software subscriptions and human assistants for tight, AI-native operating stacks that manage content, support, and sales workflows.",
-          "**Why it matters:** FieldWork needs tactical implementation guides showing how to build low-cost, high-leverage AI systems that run businesses seamlessly in the background."
+          "**What is happening:** Burnout from traditional scaling advice has triggered a massive counter-movement favoring smaller, highly profitable lifestyle businesses.",
+          "**Why is it matters:** It provides an organic audience alignment for 'Build Online. Live Offline,' attracting founders who value peace and sustainability over empty prestige."
         ]
       },
       {
-        "name": "The Anti-Hustle and Sustainable Business Movement",
+        "name": "Working Less While Scaling Revenue",
         "heat_score": {
           "total": 88,
-          "engagement": 90,
-          "velocity": 86
+          "engagement": 89,
+          "velocity": 87
         },
         "details": [
-          "**What is happening:** Public fatigue with toxic productivity and constant grinding has triggered a massive cultural shift toward stewardship, working less, and protecting mental health.",
-          "**Why it matters:** The Build Online. Live Offline ethos directly targets this rebellion, making anti-hustle messaging a primary driver for attracting burnt-out founders."
+          "**What is happening:** Creators and solo operators are unbundling revenue from time spent, proving that high-ticket niche offers can out-earn bloated agency models.",
+          "**Why is it matters:** Content must break down the financial architecture required to make higher income on a reduced, intentional work schedule."
         ]
       },
       {
-        "name": "Escaping the 9-to-5 Corporate Grind",
+        "name": "Escaping The 9-to-5 Grind Sustainably",
         "heat_score": {
           "total": 85,
           "engagement": 88,
           "velocity": 82
         },
         "details": [
-          "**What is happening:** Record numbers of corporate professionals are planning their exit strategies, seeking alternative income models that provide personal autonomy rather than ladders to climb.",
-          "**Why it matters:** FieldWork messaging needs to address the psychological hurdle of leaving stable employment to build a solo digital asset."
+          "**What is happening:** Professionals are increasingly seeking safe, structured off-ramps from corporate employment using micro-businesses rather than high-risk startups.",
+          "**Why is it matters:** FieldWork messaging can target these transition-stage individuals by offering clear steps to replace corporate income safely."
         ]
       },
       {
-        "name": "Designing a Offline-First Lifestyle Business",
+        "name": "Designing Location And Time Freedom",
         "heat_score": {
           "total": 82,
           "engagement": 80,
-          "velocity": 85
+          "velocity": 84
         },
         "details": [
-          "**What is happening:** Digital entrepreneurs are intentionally capping revenue growth targets in favor of lifestyle design, prioritizing deep personal relationships and analog hobbies over endless scaling.",
-          "**Why it matters:** This mirrors the exact premise of Live Offline, proving that the market hungers for businesses designed to support life rather than consume it."
+          "**What is happening:** Digital infrastructure allows operators to decouple earning potential from geographic constraints, though true freedom requires robust systems.",
+          "**Why is it matters:** Highlights the 'Build Online' half of the equation, demonstrating how digital leverage facilitates physical mobility."
         ]
       },
       {
-        "name": "Achieving True Time and Location Freedom",
+        "name": "Disconnecting To Reconnect Offline",
         "heat_score": {
           "total": 79,
-          "engagement": 83,
+          "engagement": 77,
+          "velocity": 81
+        },
+        "details": [
+          "**What is happening:** A sharp cultural pushback against screen addiction is leading successful entrepreneurs to deliberately prioritize outdoor adventures and family time.",
+          "**Why is it matters:** Directly validates the 'Live Offline' pillar, showing that the ultimate purpose of online leverage is enjoying the physical world."
+        ]
+      },
+      {
+        "name": "Building Lean One-Person Micro-Businesses",
+        "heat_score": {
+          "total": 76,
+          "engagement": 78,
           "velocity": 74
         },
         "details": [
-          "**What is happening:** Remote work flexibility has evolved into a demand for complete schedule independence, where location independence is paired with asynchronous work models.",
-          "**Why it matters:** FieldWork content should showcase operational models that decouple income generation from physical presence or fixed working hours."
-        ]
-      },
-      {
-        "name": "Working Less While Maximizing Profit Margins",
-        "heat_score": {
-          "total": 76,
-          "engagement": 75,
-          "velocity": 78
-        },
-        "details": [
-          "**What is happening:** Lean digital operators are proving that high-ticket, low-overhead digital offers yield better net take-home income than complex, agency-style businesses.",
-          "**Why it matters:** FieldWork offers a blueprint for restructuring business models to maximize profitability while slashing weekly operational hours."
-        ]
-      },
-      {
-        "name": "Reconnecting with Nature and Offline Communities",
-        "heat_score": {
-          "total": 72,
-          "engagement": 70,
-          "velocity": 75
-        },
-        "details": [
-          "**What is happening:** Screen fatigue is driving a counter-culture of founders taking extended offline breaks, spending time outdoors, and prioritizing local, face-to-face community.",
-          "**Why it matters:** Highlighting the offline rewards of online business builds powerful emotional resonance with the core target audience of FieldWork."
+          "**What is happening:** Complex multi-hire startups are taking a backseat to ultra-lean, highly optimized solo operations that generate high margins with zero employees.",
+          "**Why is it matters:** Serves as the structural framework for FieldWork case studies, teaching members how to keep overhead low and simplicity high."
         ]
       }
     ],
     "urgent": "",
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "file": ""
   },
   "outliers": {
@@ -109,52 +109,50 @@
         "hook": "Giant Tuna Cooked Over A Fire On A Deserted Island Beats Any Restaurant \ud83d\udd25\ud83c\udfdd\ufe0f",
         "creator": "wadepapenfus",
         "engagement": 162015,
-        "outlier_ratio": 283.6,
+        "outlier_ratio": 282.84,
         "priority_score": 99,
-        "framework": "Experiential Contrast Hook",
+        "framework": "Raw Experience Beats Modern Luxury",
         "wpm": null,
         "duration": 15.115,
         "url": "https://www.instagram.com/p/Dbng7PezuMk/",
         "date": "2026-08-04T12:02:28.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "A Tuesday Campfire Beats Corporate Prestige",
-        "angle": "Christian contrasts the quiet reality of making coffee over a camp stove on a Tuesday morning against the conventional flex of working sixty hours a week in an office. The tech and automations we build online exist solely to buy back that exact Tuesday.",
+        "headline": "A Simple Life Beats Desk Chained Success",
+        "angle": "Contrast the quiet freedom of running a simple automated business from the outdoors against the hollow prestige of grinding sixty hours a week in a high rise office.",
         "hooks": [
-          "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion.",
-          "Catching wild trout in the middle of a workday beats sitting in back-to-back Zoom meetings.",
-          "Cooking lunch over hot coals two hours from cell service beats any seven-figure hustle culture flex.",
-          "A quiet afternoon in the woods with your kids beats working sixty hours a week for a fancy title.",
-          "Sitting by a river with no unread notifications beats every corner office on earth."
+          "A simple business run from a campfire beats any high rise corner office.",
+          "Making your living outside with zero unread slacks beats a six figure corporate salary every single day.",
+          "A quiet morning on the trail while your systems run beats any busy calendar full of back to back meetings.",
+          "Building an online engine that lets you fish on a Tuesday beats any modern status symbol.",
+          "Waking up without an alarm in the middle of nowhere beats any corner office in the city."
         ],
         "talking_points": [
-          "A simple lunch cooked over an open fire in the middle of the week beats any fancy steakhouse meeting.",
-          "Most founders started their business to get free, but ended up building themselves a windowless prison.",
-          "They traded a corporate boss for fifty client emergencies and a calendar full of busywork.",
-          "The entire goal of modern technology is not to keep you glued to a glowing rectangle until midnight.",
-          "We use AI and smart automation to run our client acquisition and delivery engines quietly in the background.",
-          "You build the machine once, you test the gears, and then you step away from the keyboard.",
-          "That is the whole philosophy behind FieldWork: build your systems online so you can spend your days offline.",
-          "If your business cannot survive you taking a Tuesday off to head into the trees, you built a job, not an engine.",
-          "Comment FIELDWORK below and I will send you the blueprint we use to automate the grind and buy your weeks back."
+          "Most people are convinced that success has to look like sixty hour work weeks, endless meetings, and a shiny office.",
+          "We traded our time for titles and called it winning, but you end up chained to a laptop eight hours a day.",
+          "I took a different path, and I built systems that run in the background so I could step away from the screen.",
+          "A lean online business powered by simple automations lets you make a great living while spending your afternoons outside.",
+          "You do not need fifty employees, endless software subscriptions, or a calendar booked solid from sunrise to sunset.",
+          "You just need one clear offer, an engine that handles the delivery, and the discipline to close the laptop.",
+          "The real flex is not how busy you look, it is how much of your day belongs entirely to you.",
+          "If you want to build an online business that actually buys your freedom back, comment FIELDWORK and I will send you the breakdown."
         ],
-        "body_copy": "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion. Most people start an online business chasing freedom. Then two years later, they find themselves chained to a desk, answering Slack messages at midnight, wondering why they feel more trapped than they did in corporate. That is the hustle trap. You traded one boss for a calendar full of friction. The entire point of using AI and automation today is not to do more busywork. It is to build quiet engines that handle your lead generation, your follow-up, and your delivery without requiring your physical heartbeat in the room. When your business runs on smart systems, you do not have to ask permission to pack a bag and disappear into the woods for the afternoon. Build your systems online so you can live your actual life offline. That is what we teach inside FieldWork. Comment FIELDWORK below, and I will send you the complete framework for building an automated business that buys your time back.",
+        "body_copy": "A simple business run from a campfire beats any high rise corner office every day of the week. Most people were sold the idea that success means sixty hour work weeks, fancy titles, and a calendar booked back to back with meetings you hate. But what good is making great money if you are chained to a desk all day? I took a different route. I set up automated systems and a lean offer so the business runs quietly in the background while I spend my days outdoors doing what I actually care about. You do not need fifty employees or endless overhead. You just need one clear skill, an automated engine that handles the busywork, and the discipline to close your laptop when the work is done. The ultimate status symbol is not a corner office. It is having your time back so you can be present with the people and places you love. If you are ready to build online so you can live offline, drop FIELDWORK below and I will send you our complete setup.",
         "script": [
-          "Contrast hook: simple outdoor moment vs corporate status symbol",
-          "Call out the trap of entrepreneurship turning into desk confinement",
-          "Introduce the purpose of AI and automation as time buyback engines",
-          "Explain the core premise of FieldWork: build online, live offline",
-          "Direct call to action to comment for the setup blueprint"
+          "Hook: Outdoor freedom beats corporate status",
+          "Problem: Modern work chains us to desks for empty prestige",
+          "Shift: Automate the engine to buy back your day",
+          "Definition: True success is owning your calendar completely",
+          "Call to action: Comment FIELDWORK for the setup"
         ],
         "guidance": [
-          "Film outdoors near a campfire, a riverbank, or the back of a truck with a camp stove running.",
-          "Use clean, natural ambient audio with the sound of crackling fire or running water in the mix.",
-          "Keep on-screen text minimal and bold, matching the exact wording of the opening hook line.",
-          "Cut to quick B-roll of boiling water on a camp stove or walking through trees to reinforce the offline lifestyle.",
-          "Direct the viewer to comment FIELDWORK in the caption to trigger an automated direct message."
+          "Film outdoors near a fire, tailgate, or trailhead to visually anchor the build online live offline contrast.",
+          "Keep camera framing natural and slightly handheld, speaking directly to the viewer without corporate polish.",
+          "Add bold on-screen text for the first three seconds matching the hook statement.",
+          "Cut in short b-roll clips of packing gear, trail walking, or closing a laptop outside.",
+          "Keep the comment CTA simple and verbal at the very end of the video."
         ],
         "belief_tags": [
-          "L",
           "E2"
         ]
       },
@@ -162,51 +160,51 @@
         "hook": "The island life my soul craves \ud83c\udfdd\ufe0ffollow if you like this lifestyle \ud83d\udd25",
         "creator": "wadepapenfus",
         "engagement": 143924,
-        "outlier_ratio": 256.79,
+        "outlier_ratio": 256.1,
         "priority_score": 99,
-        "framework": "Aspirational Lifestyle Craving Hook",
+        "framework": "Visceral Identity Craving",
         "wpm": null,
         "duration": 28.234015,
         "url": "https://www.instagram.com/p/DeWuAbnCBVU/",
         "date": "2026-10-11T13:22:38.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "The Life Your Soul Craves",
-        "angle": "Show Christian in his element outdoors, contrasting the modern trap of desk-bound hustle with the quiet life you actually want to live, showing that the only reason to build smart systems online is so you can spend your days completely offline.",
+        "headline": "The Offline Life Your Soul Craves",
+        "angle": "Christian captures the raw, peaceful reality of living outdoors after setting up business systems that run without him. He invites creators and founders to trade desk hustle for real life in the field.",
         "hooks": [
-          "The quiet life your soul actually craves.",
-          "This is what you are actually working toward, whether you realize it yet or not.",
-          "The life you promised yourself before you got trapped behind a desk.",
-          "You do not need a bigger business. You need more days like this.",
-          "The reason I run an online business is simple: so I can completely disappear out here."
+          "The quiet morning by the water that your soul actually craves.",
+          "This is the offline life you were actually built for.",
+          "The version of life where your phone stays in the truck all morning.",
+          "This is what buying your time back actually looks like.",
+          "The simple outdoor life your soul keeps asking for."
         ],
         "talking_points": [
-          "Look around at where you are spending the best hours of your day right now.",
-          "Most founders started their business to buy back freedom, but ended up buying themselves a high-stress prison behind a screen.",
-          "The truth is, your soul does not crave another sixty-hour work week or a slightly bigger dashboard metric.",
-          "It craves fresh air, moving water, early mornings outside, and uninterrupted time with the people you care about most.",
-          "I spent years chained to client calls until I finally realized the game was never about working more.",
-          "The game is building simple AI and automation engines once, so your business delivers while you are completely offline.",
-          "We call it FieldWork: build online so you can live offline.",
-          "If you want to step off the hamster wheel and get back outside where you belong, send me a message with the word FIELD."
+          "Most founders think they crave a bigger company, but what they really crave is an uninterrupted morning outside.",
+          "You did not start your business to live inside a glowing screen ten hours a day.",
+          "The goal is not to hustle forever. The goal is to build your engines once and then step away.",
+          "When you use AI and lean automation properly, your business generates revenue while you are walking a trail or sitting by the water.",
+          "You build online so you can live offline with the people who matter most to you.",
+          "This is not about getting rich quick or lounging on a yacht. It is about reclaiming your actual days.",
+          "If this grounded way of working speaks to you, follow along here as we build FieldWork together."
         ],
-        "body_copy": "Look around at where you spend the best hours of your day. Most of us started a business because we wanted genuine freedom. But somewhere along the way, we built ourselves a high-stress cage made of glowing screens and back-to-back calls. Your soul does not crave a slightly bigger revenue dashboard or another sixty-hour week. It craves quiet mornings outside, fresh air, dirt on your boots, and time with the people you actually love. I spent years trapped at a desk until I realized the real goal was never working more. The goal is to build simple digital engines using automation and AI that run quietly in the background, so your business supports your life instead of consuming it. That is the entire philosophy behind FieldWork: build online so you can truly live offline. You do not need to burn out to build something that lasts. You just need the right engine under the hood. If you are ready to get off the screen and back outside where you belong, drop the word FIELD below and let us get you out there.",
+        "body_copy": "The quiet life outdoors that your soul actually craves. Most people think they want more meetings, bigger teams, and another screen to stare at. But deep down, you just want to put your phone in the truck and spend the morning by the water. You did not start your business to spend your best years trapped inside four walls. The entire point of using AI and simple automations is to build an engine that runs reliably in the background so you can step away. You build online so you can live offline. You build the systems once, and then you get back to the field, back to your craft, and back to the people you love. If this is the way you want to live and work, follow along. Let us build your business to buy back your life.",
         "script": [
-          "Visual call to the outdoor life you actually want",
-          "Identify the desk-bound trap founders fall into",
-          "Reframe true wealth as offline presence and freedom",
-          "Introduce the FieldWork mechanism of AI and automated engines",
-          "Clear low-friction call to action to connect"
+          "Hook: Name the quiet outdoor life your soul craves",
+          "Contrast: Call out the trap of endless screen time and false hustle",
+          "Solution: Use AI and automation to build engines that run without you",
+          "Philosophy: Build online so you can live offline",
+          "CTA: Follow along to build a business that buys back your time"
         ],
         "guidance": [
-          "Film in a stunning, grounded outdoor location like a mountain trail, coastal surf spot, or around a campfire at sunrise.",
-          "Use a relaxed talking-head framing with plenty of atmospheric B-roll cut in: brewing coffee outdoors, tying boots, walking through woods.",
-          "Keep on-screen text clean and minimal with a high-contrast sans-serif font displaying only the hook and the keyword FIELD.",
-          "Deliver the lines in an unhurried, calm tone without energetic internet hype, speaking directly as a trusted peer."
+          "Film outdoors near moving water, a campfire, or on a quiet trail during golden hour.",
+          "Keep camera movement natural, handheld, or static on a rock without fancy transitions.",
+          "Use clean, sans-serif on-screen text for the opening line: The offline life your soul craves.",
+          "B-roll cutaways should feature simple outdoor tasks like brewing coffee on a camp stove or walking an open trail.",
+          "Keep your delivery grounded, calm, and conversational, speaking directly to camera like you are talking to one friend."
         ],
         "belief_tags": [
-          "L",
-          "E2"
+          "E2",
+          "L"
         ]
       },
       {
@@ -215,49 +213,49 @@
         "engagement": 13717,
         "outlier_ratio": 184.7,
         "priority_score": 99,
-        "framework": "Diagnostic Metric Question",
+        "framework": "Single-Question Diagnostic",
         "wpm": null,
         "duration": 101.215,
         "url": "https://www.instagram.com/p/Dbosr4VPiqG/",
         "date": "2026-08-04T23:03:39.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "The Screen Time Audit for Founders",
-        "angle": "Christian asks founders how many hours they spent behind a screen this week, then reveals how simple automations can cut that number in half so they can get outside.",
+        "headline": "The Client Delivery Time Test",
+        "angle": "Christian asks founders how long their client delivery takes, then shows how replacing manual touchpoints with simple automated engines gives them their week back without hurting the client experience.",
         "hooks": [
-          "How many hours did you spend behind a screen this week?",
-          "How long does it take you to onboard a single client?",
-          "How many tabs do you have open on your laptop right now?",
-          "How many hours of your week belong to admin instead of your life?",
-          "How long would your business survive if you turned your phone off today?"
+          "How long does your client delivery actually take?",
+          "How many hours did you spend in client inboxes this week?",
+          "How long does it take you to onboard one new client?",
+          "How many hours of your week are tied to manual client check-ins?",
+          "How long is your delivery process from payment to finish?"
         ],
         "talking_points": [
-          "How many hours did you spend behind a screen this week?",
-          "Most founders I talk with say forty, fifty, or even sixty hours, but half of that time is spent on repetitive busywork.",
-          "You are copying data between spreadsheets, answering the exact same client questions, and chasing invoices by hand.",
-          "None of that is why you started this business in the first place.",
-          "With a couple of basic AI automations, you can hand off the intake, the onboarding, and the weekly reporting completely.",
-          "You set the system up once, let the software handle the delivery, and immediately reclaim ten to fifteen hours every single week.",
-          "The goal was never to spend your whole life sitting at a desk answering notifications.",
-          "Build the engine online so you can actually live offline.",
-          "Comment SYSTEM below and I will send you the breakdown of the three automations we use to buy our time back."
+          "Start by asking directly: how long does your client delivery actually take you each week?",
+          "Most founders I talk to quote the Zoom call time, but they forget the prep, the follow-up, the asset sharing, and the endless email ping-pong.",
+          "When you add up the admin friction, a thirty minute call quietly turns into three hours of hidden work.",
+          "If you have five clients, that is fifteen hours lost to tasks a simple system could run for you.",
+          "In FieldWork, the first thing we build is an automated delivery engine using basic AI tools and smart workflows.",
+          "You record your standard guidance once, let automation handle the onboarding assets, and keep your calendar clean.",
+          "Your client gets a faster, sharper experience, and you get fifteen hours back every single week.",
+          "Build the engine once so you can log off and go live your actual life.",
+          "Comment ENGINE below and I will send you the breakdown of how we set this up."
         ],
-        "body_copy": "How many hours did you spend behind a screen this week? Most founders I talk with tell me forty, fifty, or even sixty hours. But when we actually audit where that time went, nearly half of it was eaten up by repetitive admin. You are manually onboarding clients, typing out the same email replies, moving data between spreadsheets, and chasing invoices. None of that is the deep work you actually enjoy doing. With a few simple automations, you can take those manual tasks completely off your plate. You build the engine once, let it run quietly in the background, and immediately buy back ten to fifteen hours every week. The whole point of running an online business is freedom, not spending twelve hours a day glued to a glowing monitor. Build online so you can live offline. If you want to see the exact workflow we use to strip out the busywork and get back outside, comment SYSTEM below and I will send it over.",
+        "body_copy": "How long does your client delivery actually take? Most founders I speak with give me the call time. They say forty minutes once a week. But they forget the calendar coordination, the manual prep notes, the asset links, and the four follow-up emails answering basic logistics. That forty minute call quietly becomes three hours of desk work. Multiply that across six clients, and half your week vanishes into admin tasks that never needed your personal hands. In FieldWork, we fix this by building an automated delivery engine. You map the recurring questions, capture your best assets once, and let simple automation deliver the right resource at the exact moment your client needs it. The client gets an immediate, world-class experience, and you get fifteen hours back on your calendar. You do not need to work eighty hours a week to run an exceptional business. You just need to build the engines that do the heavy lifting for you, so you can close your laptop and get outside. Comment ENGINE below and I will send you the exact workflow.",
         "script": [
-          "Open with the diagnostic question about screen time",
-          "Call out the hidden admin trap founders fall into",
-          "Show how simple automations eliminate the manual busywork",
-          "Reframe the real goal of business as offline freedom",
-          "Call to action to comment for the workflow breakdown"
+          "Open with the direct diagnostic question about delivery time",
+          "Expose the hidden hours founders forget to count",
+          "Show the cumulative cost on weekly freedom",
+          "Introduce the FieldWork automated engine solution",
+          "State the win-win for client quality and personal freedom",
+          "Deliver the clear comment call to action"
         ],
         "guidance": [
-          "Film handheld in a natural outdoor or workshop setting to reinforce the grounded, offline lifestyle.",
-          "Use a clean on-screen text hook that matches the first spoken question word for word.",
-          "Cut quickly between sentences to maintain a steady, relaxed pacing without dead air.",
-          "Add subtle b-roll cuts of closing a laptop or walking outside halfway through the video."
+          "Shoot talking-head style on a back porch, truck tailgate, or workbench with natural daylight to match the grounded FieldWork tone.",
+          "Put the opening question on screen in bold, clean white text during the first two seconds.",
+          "Keep eye contact steady with the lens, speaking at a calm, conversational cadence without frantic pacing.",
+          "Cut to a quick screen capture or clean b-roll clip of closing a laptop when mentioning logging off."
         ],
         "belief_tags": [
-          "B",
           "F"
         ]
       },
@@ -265,52 +263,50 @@
         "hook": "I got the best seat at this seafood restaurant ",
         "creator": "wadepapenfus",
         "engagement": 46127,
-        "outlier_ratio": 159.82,
+        "outlier_ratio": 159.39,
         "priority_score": 99,
-        "framework": "Ironic Context Reframe",
+        "framework": "Ironic Luxury Misdirection",
         "wpm": null,
         "duration": 34.573063,
         "url": "https://www.instagram.com/p/DdzU7OoxLlO/",
         "date": "2026-09-27T19:10:51.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "The New Corner Office",
-        "angle": "Christian contrasts the classic high-status desk job with his actual workspace outdoors, showing how simple automation systems buy you the freedom to build online and live offline.",
+        "headline": "The Best Corner Office In Town",
+        "angle": "Christian sits on the tailgate of his truck or a rock ledge drinking coffee, claiming he landed the best corner office in town, then explains how automated systems let you trade a desk for open air.",
         "hooks": [
-          "I finally got the corner office at this tech company.",
-          "People ask why I spent ten years building an online business. This is my desk.",
-          "Found the ultimate workstation setup, and it doesn't have a single screen mount.",
-          "They told me climbing the ladder got you the best view in the building.",
-          "My entire company runs while I sit in this conference room."
+          "I managed to book the best corner office in the city today.",
+          "People ask how I afford the rent on an office like this.",
+          "Pretty sure I just got the best desk in the entire building.",
+          "You could not pay me to trade this conference room for a glass tower.",
+          "My calendar said mandatory team meeting, so I booked this view."
         ],
         "talking_points": [
-          "I finally got the corner office at this tech company.",
-          "Ten years ago I thought success meant an ergonomic chair, dual monitors, and twelve hours staring into glass.",
-          "Most founders I talk to trade a forty-hour job for an eighty-hour prison they built with their own hands.",
-          "The turning point for me was realizing your business should serve your life, not the other way around.",
-          "We spent the last few years building simple systems and automations that handle client intake, delivery, and follow-up without me touching them every day.",
-          "You build the engines once so you can step away and return to the field.",
-          "That is the whole heartbeat behind FieldWork: build online, live offline.",
-          "If you want to pull your business out of your inbox and get back to the things that matter, comment FIELD and I will send you the breakdown."
+          "I think I found the best corner office in town, and the monthly rent is zero dollars.",
+          "For years I thought freedom meant grinding eighty hours a week behind dual monitors just to earn one week off a year.",
+          "Most founders build a business that just ends up building a cage around them.",
+          "The turning point came when I stopped trading hours for dollars and started letting automated systems handle the heavy lifting.",
+          "When you use simple AI workflows and dialed-in offers, the business handles delivery and lead flow while you are out here.",
+          "You do not need to quit your craft, you just need systems that buy back your calendar.",
+          "That is the whole philosophy behind FieldWork: build the engine once online so you can live your real life offline.",
+          "If you are tired of being chained to your desk and want your time back, drop the word FIELD below and I will send you the breakdown."
         ],
-        "body_copy": "I finally got the corner office at this tech company. Years ago I genuinely believed success looked like dual monitors, an ergonomic chair, and twelve straight hours staring into glass. Most founders I know fell into the exact same trap. They traded a corporate job for an eighty-hour week they built with their own hands. The real shift happened when I stopped treating hustle like a badge of honor and started treating business like an engine. We spent the last few years setting up simple AI tools and background automations that handle the heavy lifting. The client onboarding runs. The delivery moves forward. The daily operations keep turning without me babysitting a screen every afternoon. That is the whole idea behind FieldWork. You build the engine once, you build it cleanly, and then you step outside and live your actual life. Build online so you can live offline. If you are ready to pull your business out of your inbox and reclaim your calendar, comment FIELD below and I will send you the roadmap.",
+        "body_copy": "I think I managed to land the best corner office in town today. For a long time, I bought into the idea that being a serious entrepreneur meant being glued to a desk twelve hours a day. You tell yourself you are building freedom, but you wake up five years later realizing you just built yourself a very expensive cage. The shift happens when you stop running every manual task yourself. You build online assets and AI-driven systems that run in the background. The leads come in, the client onboarding takes care of itself, and the business actually supports your life instead of consuming it. That is the entire premise of FieldWork. We help operators, coaches, and experts install the systems once so they can unplug and get back out here. You build online so you can live offline. If you have a real skill and you are ready to get your calendar back without burning your revenue to the ground, comment FIELD below and I will send you the blueprint.",
         "script": [
-          "Ironic visual hook showing the outdoor workspace.",
-          "Relatable trap of trading a corporate job for desk prison.",
-          "The core mindset shift toward automated business engines.",
-          "Concrete explanation of what runs without him.",
-          "The FieldWork rally cry of building online to live offline.",
-          "Clear, low-friction comment call to action."
+          "Beat 1: Visual misdirection hook sitting outside claiming it is the best corner office.",
+          "Beat 2: The trap of trading your entire life to sit behind a screen.",
+          "Beat 3: The mindset shift from manual hustle to automated online engines.",
+          "Beat 4: The FieldWork core principle of building online to live offline.",
+          "Beat 5: Direct, low-friction comment CTA to get the system breakdown."
         ],
         "guidance": [
-          "Film on location outdoors, such as the tailgate of a truck, a quiet trailhead, or a campsite with a laptop closed beside you.",
-          "Open with an expansive landscape wide shot, then cut to Christian speaking directly to camera in a calm, relaxed posture.",
-          "On-screen text hook in the first three seconds: I finally got the corner office.",
-          "Keep camera movement natural and audio crisp, with subtle natural outdoor ambience underneath.",
-          "Deliver the CTA naturally toward the lens without raising energy or sounding like an infomercial."
+          "Film on location outdoors: sitting on a tailgate, a camp chair by a fire, or a rock overlook with a thermos in hand.",
+          "Keep the opening frame tight on Christian looking comfortable, then pan slightly to reveal the wide open landscape.",
+          "Use subtle, clean on-screen text for the hook and core takeaways, avoiding flashy mr-beast style captions.",
+          "Deliver the lines in a relaxed, calm speaking tone like you are talking to one friend sitting across from you.",
+          "End the video looking back out at the view as the comment CTA appears on screen."
         ],
         "belief_tags": [
-          "L",
           "E2"
         ]
       },
@@ -320,47 +316,46 @@
         "engagement": 3488,
         "outlier_ratio": 156.22,
         "priority_score": 99,
-        "framework": "Third-party creator revenue teardown",
+        "framework": "Creator Business Breakdown",
         "wpm": null,
         "duration": 101.47,
         "url": "https://www.instagram.com/p/Db3a6tuB5NP/",
         "date": "2026-08-10T16:15:06.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "How Solo Operators Quietly Make Bank",
-        "angle": "Analyze how smart creators build high-margin revenue engines behind the scenes so they can spend their actual days away from the screen.",
+        "headline": "The Quiet Million Dollar Solo Model",
+        "angle": "Break down how a high-profile creator runs a lean, automated online business that prints money while keeping their actual working hours tiny. Show how the FieldWork philosophy of building engines once lets someone make bank while living mostly offline.",
         "hooks": [
-          "Most people think Greg O'Gallagher just sells workout plans, but look at what is actually running behind the scenes.",
-          "This creator is quietly pulling in seven figures while spending half his week completely unplugged.",
-          "The reason this business makes bank is not because he works sixty hours a week.",
-          "Here is the exact revenue engine making this creator bank without chaining him to a laptop.",
-          "You see the front facing content, but here is the actual automated machine running in the background."
+          "Most people think Greg O Gallagher makes his money from fitness workouts, but his real business engine is completely different.",
+          "Dan Koe is quietly pulling seven figures a year, and his entire backend runs on three simple assets.",
+          "This creator is making bank every single month, but he barely spends two hours a day on his computer.",
+          "Everyone sees the viral videos, but almost nobody notices the automated machine printing cash behind the scenes.",
+          "How one solo creator built an eight figure empire without hiring an army of employees or living at his desk."
         ],
         "talking_points": [
-          "Most people look at high-earning creators and assume they are glued to their desks twelve hours a day.",
-          "Take someone like Greg O'Gallagher or any sharp solo founder who looks like they have endless free time.",
-          "The secret is not grinding harder; it is the fact that they separated their income from their calendar.",
-          "They set up a simple digital asset once, connected it to an automated delivery system, and let AI handle the heavy lifting.",
-          "When a new person enters their world, the system delivers the value, collects the payment, and runs the onboarding automatically.",
-          "That is how you see them out hiking, traveling, or just living their life while the business continues to grow.",
-          "You do not need a massive team or complicated software stacks to do this for your own expertise.",
-          "Inside FieldWork, we help you build those exact engines once so you can finally get back out into the field.",
-          "Comment ENGINE below and I will send you the breakdown of how we set this up."
+          "Most people see big creators posting lifestyle clips and assume they spend all day grinding out content.",
+          "The truth is, the ones making real bank have built a system where the front end gets attention and the backend runs on autopilot.",
+          "They do not trade hours for dollars, and they definitely do not babysit thirty employees on Slack all day.",
+          "Instead, they build one core digital offer, plug in automated delivery, and use simple AI systems to handle customer onboarding and support.",
+          "Once those engines are set up, content just acts as fuel for a machine that already knows how to convert and fulfill.",
+          "That is the difference between owning an online job that burns you out and owning an online business that buys back your freedom.",
+          "We call this building online so you can live offline, because the goal was never to stare at a screen for sixty hours a week.",
+          "If you want to see the exact blueprint we use inside FieldWork to build this kind of business engine, drop the word FIELD below and I will send it over."
         ],
-        "body_copy": "Most people look at high-earning creators and assume they are trapped at their desks twelve hours a day. Take someone who is clearly making bank while spending half their week outdoors or training. They did not get there by trading more hours for dollars. They did it by separating their calendar from their revenue. Behind the simple videos you see on your feed is a quiet automated engine. They packaged their expertise into a clear digital offer once. Then they plugged in smart automation to handle the onboarding, the delivery, and the follow up without lifting a finger. That means when revenue hits their account, they are usually out on a trail or having dinner with their family, not putting out fires behind a screen. You do not need a twenty person team or complicated software to pull this off. You just need to build the right foundation once so the business runs while you live your life. If you want to see the exact blueprint we use inside FieldWork to set up these automated engines, comment ENGINE below and I will send over the breakdown.",
+        "body_copy": "Most people see creators making bank and assume they spend sixty hours a week chained to a laptop. But if you look under the hood of the smartest operators, you realize their actual business is shockingly simple. They are not juggling thirty employees, and they are not stuck doing custom delivery for every single client. They built a clean, automated backend once. One sharp offer, one automated onboarding pipeline, and simple AI systems that run support in the background. The content you see on your feed is just fuel for an engine that already works without them. That is the whole secret to building online so you can live offline. You stop building an internet job that traps you, and you start building a digital asset that buys back your time. It means you can make real money, take the afternoon off, go outside, and actually be present with the people you love. If you are ready to build that kind of leveraged engine for your own business, drop the word FIELD in the comments and I will send you the breakdown.",
         "script": [
-          "Challenge the assumption that big revenue requires endless screen time",
-          "Point out high-earning creators who live offline",
-          "Reveal the hidden automated engine doing the heavy lifting",
-          "Explain how simple systems separate income from hours worked",
-          "Present FieldWork as the blueprint to build this once",
-          "Deliver a direct comment keyword call to action"
+          "Hook: Call out the myth of how high-earning creators actually spend their time",
+          "Setup: Reveal the reality of their lean, automated backend systems",
+          "Meat: Explain the three core assets that run without manual labor",
+          "FieldWork philosophy: The contrast between an online job and building online to live offline",
+          "Call to action: Comment FIELD for the backend blueprint"
         ],
         "guidance": [
-          "Film in a casual outdoor setting or natural light workshop holding the phone naturally.",
-          "Add a green screen cutout or screenshot of a creator business structure for visual proof in the first three seconds.",
-          "Keep text overlays minimal, high contrast, and placed in the center reading area.",
-          "End with a clear on-screen prompt showing the word ENGINE in bold white text."
+          "Film in a natural setting like a front porch, a cabin table, or walking on a dirt trail to reinforce the offline lifestyle.",
+          "Use quick on-screen screenshots of simple business architectures, funnel maps, or clean minimalist dashboards when explaining the backend.",
+          "Keep the delivery conversational and grounded, speaking directly into the lens like you are explaining it to a friend across a campfire.",
+          "Place bold, simple text on screen for the hook: How they actually make bank.",
+          "End with a clear, calm prompt to comment FIELD in the comments."
         ],
         "belief_tags": [
           "B",
@@ -373,201 +368,207 @@
         "engagement": 9168,
         "outlier_ratio": 129.96,
         "priority_score": 99,
-        "framework": "The Multi-Year Countdown Commitment",
+        "framework": "The Public Countdown Stake",
         "wpm": null,
         "duration": 105.347481,
         "url": "https://www.instagram.com/p/DdzT-V2NXXY/",
         "date": "2026-09-27T19:00:05.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "Setting a Three Year Freedom Timer",
-        "angle": "Christian frames a three-year timer not as a hustle-till-you-drop sprint, but as the deliberate window to install AI and automation systems so you never have to work behind a screen full time again.",
+        "headline": "The Three Year Freedom Clock",
+        "angle": "Christian sets a three year timer on building automated business engines that fully buy back his time, challenging founders to stop trading decades for a desk.",
         "hooks": [
-          "Your three year timer starts today, whether you plan for it or not.",
-          "If you give me three years of smart builds, you get the rest of your life back.",
-          "Three year countdown starts now. Here is the exact roadmap out from behind the desk.",
-          "Most people spend forty years renting their time. We are setting a three year clock instead.",
-          "A three year timer to fully automate your knowledge business begins the moment you decide."
+          "The three year timer starts today.",
+          "Give yourself three years to never sit in an office again.",
+          "My three year freedom clock officially starts right now.",
+          "Most people give forty years to a desk. I am taking three.",
+          "The three year timer to complete offline freedom starts today."
         ],
         "talking_points": [
-          "Most people spend forty years chained to a laptop because they never set an expiration date on their grind.",
-          "If you do not put a timeline on when your business must run without you, the default answer is never.",
-          "Here is the rule we live by: give yourself a three year runway to build the engine once.",
-          "Year one is about packaging your expertise and turning messy manual tasks into clean systems.",
-          "Year two is handing those systems over to lightweight AI and simple automations that run while you sleep.",
-          "Year three is stepping out of the day to day operations completely and returning to the real world.",
-          "You do not need an eighty hour work week to do this, you just need clear boundaries and the right leverage.",
-          "Build your engine online so you can spend the rest of your days offline doing what matters.",
-          "If you want the framework we use to install these systems inside FieldWork, drop a comment below and I will send you the breakdown."
+          "The three year timer starts right now.",
+          "Most people sign up for a forty year plan without even realizing it.",
+          "They trade forty hours every week just to spend their best years looking at a screen under fluorescent lighting.",
+          "I am setting a hard clock on a completely different model.",
+          "Three years to build clean, automated online engines using AI that do the heavy lifting while you live your life.",
+          "Not to build an empire that keeps you trapped on your phone all weekend.",
+          "The goal is simple: build online so you can live offline.",
+          "Set up the systems once, put the operations on auto, and get back out into the field with your family.",
+          "If you want to run this three year sprint with me inside FieldWork, drop the word TIMER below."
         ],
-        "body_copy": "Your three year timer starts today, whether you plan for it or not. Most founders spend decades chained to a desk simply because they never set an expiration date on trading time for money. If you do not decide when your business must run without your daily presence, the default answer is never. That is why we run on a three year clock. Year one is about packaging what you know and cleaning up the manual chaos. Year two is letting AI and smart automations handle the delivery, the follow-ups, and the pipeline. Year three is when you quietly step out of the daily machine and spend your days back out in the field. You do not need to burn out to build something that lasts. You just need to build the engine once so it buys your hours back for good. Build online, live offline. If you want the blueprint we use inside FieldWork to set your own timer, comment TIMER below and I will send it over.",
+        "body_copy": "The three year timer starts right now. Most people silently agree to a forty year sentence without realizing it. They trade forty hours every single week, spending their sharpest years staring into a glass screen under office lights. I am putting a hard clock on a different path. Three years to build clean, automated online systems with AI that handle the grind while you actually live your life. This is not about building some massive hustle machine that chains you to Slack all weekend. The entire point is to build online so you can live offline. You set up the engine once, you let the automation work the night shift, and you buy your daylight hours back. Spend that time on trails, with your kids, or working with your hands outside. Forty years is too long to wait to live. If you want to start your own clock, comment TIMER and I will share how we build this inside FieldWork.",
         "script": [
-          "Declare the reality of the three year clock",
-          "Call out the trap of working without an expiration date",
-          "Break down years one, two, and three step by step",
-          "Reinforce the philosophy of building once to live offline",
-          "Call to action to get the FieldWork framework"
+          "Beat 1: Declare the three year countdown clock.",
+          "Beat 2: Contrast it against the standard forty year career trap.",
+          "Beat 3: Introduce the automated business model built with AI.",
+          "Beat 4: State the core philosophy of building online to live offline.",
+          "Beat 5: Call to action to start the timer together."
         ],
         "guidance": [
-          "Film handheld or on a tripod in an outdoor setting like a porch, trail, or workshop to reinforce the offline lifestyle.",
-          "Put large, clean text on screen for the opening hook: '3-year timer starts now' to mirror the viral format.",
-          "Keep pacing deliberate, calm, and grounded, avoiding rapid-fire hype or aggressive cuts.",
-          "Cut to quick B-roll clips of packing a bag, closing a laptop, or walking outdoors during the breakdown of year three."
+          "Film outside in natural morning light, maybe sitting on the tailgate of a truck or by a quiet trailhead with no tech visible.",
+          "Keep the opening shot static with bold, clean text on screen reading 3YR TIMER STARTS NOW.",
+          "Use subtle b-roll cuts showing life away from screens like walking dogs, campfires, or trail running.",
+          "Deliver the script with calm, steady eye contact, speaking like an older brother rather than a hype creator.",
+          "Add a pinned comment repeating the keyword TIMER to trigger automated DM delivery of the FieldWork overview."
         ],
         "belief_tags": [
-          "B",
-          "F"
+          "B"
         ]
       },
       {
         "hook": "People think I don\u2019t want to get married.",
         "creator": "jrp.co",
         "engagement": 192606,
-        "outlier_ratio": 76.13,
+        "outlier_ratio": 74.43,
         "priority_score": 99,
-        "framework": "Misconception Flip / Standards Manifesto",
+        "framework": "The Misconception Reversal",
         "wpm": null,
         "duration": 72.003,
         "url": "https://www.instagram.com/p/DaRjRP_sWVn/",
         "date": "2026-07-02T02:46:32.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "Why I Refuse to Settle for Hustle",
-        "angle": "Address the misconception that wanting a quiet, offline life means you do not want a wildly profitable business, contrasting a trap business with an automated asset built for freedom.",
+        "headline": "Why My Standards For Business Are High",
+        "angle": "Address the misconception that wanting a quiet, offline life means you lack ambition, reframing high operational standards around AI and automation as the only way to protect your freedom.",
         "hooks": [
-          "People think I do not want to build a big business.",
-          "People think I am against making serious money online.",
-          "People think I do not want to scale.",
-          "People think living offline means you lack business ambition.",
-          "People think I stepped back from the hustle because I got lazy."
+          "People think I don't want to build a big business.",
+          "People think living offline means you lack ambition.",
+          "People think I gave up on scaling my company.",
+          "People think working twenty hours a week means you are lazy.",
+          "People think I stepped back because I could not handle the grind."
         ],
         "talking_points": [
-          "People think I do not want to build a big business, but they are completely wrong.",
-          "I want a business that generates high revenue, delivers exceptional results for clients, and grows month after month.",
-          "I also want a quiet calendar, long mornings with my family, and the ability to turn my phone off for three days without anxiety.",
-          "My standards for the model are just very high.",
-          "That is not because I am afraid of work. It is because I have seen what happens when founders build a business that demands their soul just to stay afloat.",
-          "The way you design your business model will dictate your stress levels, your marriage, your presence with your kids, and your health.",
-          "I would rather spend six months building smart AI systems and automated operations than spend the next twenty years chained to an inbox.",
-          "Some decisions are simply too important to rush. Build online, live offline."
+          "People think I do not want to build a serious business. They are wrong.",
+          "I want a business that generates healthy profits, serves people deeply, and gives me complete control over my calendar.",
+          "I want mornings outside, afternoons on the trail, and evenings around a dinner table with the people I love most.",
+          "My standards for how I work are extremely high.",
+          "Not because I think work should be easy, but because I have seen what happens when founders build businesses that trap them.",
+          "The business model you choose will influence your health, your peace of mind, your presence as a parent, and your sanity.",
+          "I would rather spend the time building lean systems and AI engines properly today than spend the next twenty years chained to a glowing screen wishing I had built it differently.",
+          "Some parts of your life are simply too important to sacrifice for a revenue screenshot.",
+          "If you want to build online so you can live offline, drop me a comment and I will share how we build FieldWork."
         ],
-        "body_copy": "People think I do not want to build a big business. They are wrong. I want a business that makes serious money. I want one that solves real problems for great clients, creates true financial security, and grows steadily every single month. I want a calm calendar. I want an empty inbox. I want the freedom to take a Tuesday afternoon off to go surfing or sit by a campfire with my kids without feeling sick about what is breaking behind the scenes. My standards are high. Not because I am afraid of hard work, but because I have seen what happens when people build the wrong vehicle. They create a cage disguised as a company. The business model you choose will influence your peace of mind, your marriage, your health, and your future. Almost everything. I would rather take the time to build smart systems and AI automations upfront than spend decades wishing I had not built myself into a prison. Some things are too important to rush.",
+        "body_copy": "People think I do not want to build a big business. They are wrong. I want a company that prints profit, serves great clients, and lets me log off at two in the afternoon. I want mornings outside, afternoons with dirt on my boots, and evenings fully present with my family without a phone buzzing in my pocket. My standards for my work are high. Not because I am afraid of hard effort, but because I have seen what happens when founders build a business that becomes their prison. The operational model you choose dictates your health, your peace, your marriage, and your relationship with your kids. It dictates almost everything. I would rather take the time to build clean systems, smart automations, and AI workflows upfront than spend the next twenty years chained to an inbox wishing I had chosen differently. You do not have to settle for hustle culture just to earn a great living. Some parts of life are simply too sacred to trade away for a desk. If you are ready to build an online engine that buys back your time, comment FIELDWORK below and let us build it right.",
         "script": [
-          "Beat 1: The misconception (people think I lack ambition).",
-          "Beat 2: The true vision (high revenue paired with true peace and family time).",
-          "Beat 3: High standards explained (not fear of work, but fear of building a cage).",
-          "Beat 4: The stakes (the model dictates your marriage, health, and peace).",
-          "Beat 5: The resolution (take time to build smart systems rather than rush into burnout)."
+          "Beat 1: Challenge the assumption about lacking ambition",
+          "Beat 2: State the true vision of profit paired with real life",
+          "Beat 3: Explain that high standards exist to avoid founder burnout",
+          "Beat 4: Highlight the real stakes on family, health, and peace",
+          "Beat 5: Contrast upfront system building with decades of regret",
+          "Beat 6: Clear low-friction invitation to FieldWork"
         ],
         "guidance": [
-          "Film walking outside in natural light or sitting comfortably on a porch or by a campfire. No sterile studio setup.",
-          "Deliver the lines at a measured, grounded pace with genuine eye contact. Do not rush or use hype-creator cadence.",
-          "Use subtle, minimal text on screen for the first two sentences to stop the scroll.",
-          "Keep background cuts minimal. One continuous take or two natural punch-ins will feel far more authentic than rapid jump cuts."
+          "Film outdoors in natural light, sitting on a porch, tail gate, or camp chair to visually reinforce the offline theme.",
+          "Keep camera framing steady at eye level with zero fast cuts during the first three sentences to build trust.",
+          "Overlay clean white sans-serif text for the first hook line: People think I do not want to build a big business.",
+          "Cut in brief b-roll of closing a laptop, walking a dog outdoors, or stepping onto a trail during the middle section.",
+          "Deliver the final call to action directly to the lens with calm certainty instead of high energy excitement."
         ],
         "belief_tags": [
-          "B",
-          "E2"
+          "B"
         ]
       },
       {
         "hook": "I am ok without, and I think that makes a lot of people mad.",
         "creator": "jrp.co",
         "engagement": 98109,
-        "outlier_ratio": 46.51,
+        "outlier_ratio": 45.47,
         "priority_score": 99,
-        "framework": "Quiet Defiance",
+        "framework": "Contentment Provocation",
         "wpm": null,
         "duration": 53.01,
         "url": "https://www.instagram.com/p/DcCS1ZQs2bT/",
         "date": "2026-08-14T21:42:28.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "The Freedom of Choosing Less",
-        "angle": "Christian shares his refusal to chase traditional startup vanity metrics like massive teams and endless work hours, explaining how building simple automated systems lets him walk away from his screen and actually live.",
+        "headline": "I Am Done Chasing More",
+        "angle": "Christian shares that stepping away from the endless hustle to live offline bothers people who equate business success with 80-hour workweeks. He explains how setting up simple systems lets you earn well while spending your days outdoors with the people who matter.",
         "hooks": [
-          "I am completely fine running a business that does not scale to forty employees, and it seems to confuse a lot of people.",
-          "I do not want an eight-figure empire if it means living glued to a chair, and that makes hustle culture furious.",
-          "I am completely fine working three days a week, and it genuinely bothers people who think exhaustion is a badge of honor.",
-          "I turned down the whole hyper-growth playbook to spend more time outside, and some founders treat that like a betrayal.",
-          "I am completely okay building a quieter business, and that seems to make the loudest people angry."
+          "I am completely fine working twenty hours a week, and it seems to make people angry.",
+          "I do not want an eight-figure empire, and that genuinely confuses a lot of founders.",
+          "I am okay closing my laptop at two in the afternoon, and the hustle crowd hates it.",
+          "I chose a quiet life over a giant company, and people keep telling me I am playing small.",
+          "I built a business just to get away from my desk, and it drives workaholics crazy."
         ],
         "talking_points": [
-          "I am completely fine without a massive office, a giant payroll, and eighty-hour workweeks, and I think that makes a lot of people mad.",
-          "Every corner of the internet tells founders they need to grind until midnight and measure their worth by headcount.",
-          "I fell into that trap early on, believing that bigger always meant better, until I realized my calendar owned me completely.",
-          "A few years ago, I decided to build differently using modern AI and tight automations instead of piling on human overhead.",
-          "The goal was never to see how big I could blow up the revenue number just to brag on social media.",
-          "The real goal was buying my time back so I could fish, surf, and be fully present with my family without my phone buzzing.",
-          "When you tell people you built a lean online engine specifically so you could live offline, they sometimes take it as an attack on their hustle.",
-          "It is not an attack, it is just a choice to measure wealth in daylight hours instead of stress.",
-          "If you want to build an online engine that pays you well and leaves you alone, check the link in my bio for FieldWork."
+          "I am totally fine not running an eight-figure empire, and for some reason, that makes a lot of business owners mad.",
+          "Everywhere you look online, people preach that you need a huge team, fancy office space, and fourteen-hour workdays to matter.",
+          "The truth is, I spent years chained to a screen because I bought into that exact lie.",
+          "Eventually I realized I did not want more meetings, more payroll, or more stress. I just wanted my time back.",
+          "So I designed my business backwards, starting with the life I actually wanted in the woods and on the trails.",
+          "By using smart automation and simple AI workflows, you can build reliable systems that run without you babysitting them all day.",
+          "You do not need to work eighty hours a week to make great money and serve your clients well.",
+          "The real goal was never to see how long you can sit in an office chair. It was to build online so you could finally live offline.",
+          "If you are tired of the hustle hamster wheel and want to build a business that buys back your freedom, drop the word FIELD below and let us talk."
         ],
-        "body_copy": "I am completely fine running a business that does not scale to fifty employees, and I think that makes a lot of people mad. The internet constantly preaches hyper-growth. You are told to raise money, hire dozens of people, and wear seventy-hour workweeks like a medal. I tried that route, and all it bought me was a full calendar and zero time outdoors. So I changed direction. I used automation and simple AI workflows to build an online business designed to protect my freedom instead of feeding my ego. It makes great money, but more importantly, it lets me close the laptop at noon to go surf or spend uninterrupted time with my family. Some folks think walking away from the grind means you lack ambition. I think genuine ambition is deciding exactly how much you need, building an engine that delivers it reliably, and spending the rest of your life actually living. If you are ready to build online so you can live offline, drop a comment below or check FieldWork through the link in my profile.",
+        "body_copy": "I am totally fine working twenty hours a week, and for some reason, that makes a lot of people mad. The internet tells you every day that you need to scale to eight figures, manage thirty employees, and grind until midnight to be successful. I bought into that lie for years, and all it gave me was burnout and a permanent view of my desk. Eventually I realized I did not want a bigger empire. I just wanted my life back. So I rebuilt everything around one simple rule: build online, live offline. By using clean automation and simple AI systems, you can deliver incredible work for your clients without babysitting a screen all day. You do not need to sacrifice your mornings, your family, or your time outside just to build a profitable business. The real flex is not how many hours you work. The real flex is having a business that supports your life instead of consuming it. If you have an existing skill and want to automate the back end so you can step away from your desk, comment FIELD below and I will send over the details.",
         "script": [
-          "State contentment with rejecting hyper-scale and address the friction it causes.",
-          "Contrast hustle culture expectations with the burnout they actually produce.",
-          "Introduce the smarter alternative: lean automated systems over overhead.",
-          "Define true wealth as reclaiming daylight and presence with loved ones.",
-          "Offer the FieldWork framework to those who want freedom over vanity."
+          "Challenge the prevailing hustle culture narrative with a calm admission of contentment.",
+          "Expose the burnout trap of chasing scale for the sake of scale.",
+          "Introduce the alternative approach of designing the business around your life.",
+          "Explain how automation and AI create real leverage and buy back time.",
+          "Deliver the core FieldWork philosophy on true wealth.",
+          "Clear, direct call to action to receive program details."
         ],
         "guidance": [
-          "Film outdoors in natural, grounded light like a tailgate, a front porch, or a campfire setting with a simple handheld setup.",
-          "Keep camera eye level, speaking calmly and conversational without manufactured hype or fast pacing.",
-          "Overlay simple, clean text during the opening line to stop scrollers: I am okay without a huge company, and it bothers people.",
-          "Cut to brief b-roll of walking outside, packing gear, or closing a laptop quietly to reinforce the offline lifestyle.",
-          "Keep the verbal CTA quiet and confident, pointing viewers to FieldWork in the bio or comments."
+          "Film in a calm, outdoor environment like a porch, backyard, or campsite with natural light and ambient outdoor sound.",
+          "Use a medium close-up shot looking directly into the lens with a relaxed, grounded posture.",
+          "Keep on-screen captions clean and minimal in plain white font without distracting motion graphics.",
+          "Cut in brief b-roll of closing a laptop, packing a backpack, or walking on a dirt trail.",
+          "Ensure the call to action prompt remains visible on screen during the final five seconds."
         ],
         "belief_tags": [
-          "B",
-          "E2"
+          "L",
+          "I"
         ]
       },
       {
         "hook": "Real",
         "creator": "jrp.co",
         "engagement": 76606,
-        "outlier_ratio": 38.58,
+        "outlier_ratio": 37.72,
         "priority_score": 99,
-        "framework": "Raw Relatability / Honest Reality Check",
+        "framework": "Raw Relatable Reality Check",
         "wpm": null,
         "duration": 57.049976,
         "url": "https://www.instagram.com/p/DdKux49sa2d/",
         "date": "2026-09-12T00:48:25.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "The Silent Cost of Grinding",
-        "angle": "Christian exposes the quiet trap of building a business that takes over your entire life, contrasting performative hustle with true quiet freedom outside.",
+        "headline": "The Screen Time Trap Nobody Mentions",
+        "angle": "Call out the irony of starting an online business for freedom only to end up staring at a laptop twelve hours a day, then show how simple systems let you step away.",
         "hooks": [
-          "Most people are not building a business. They are building a cage.",
-          "You won sixteen hours of work today, but you missed the sunset completely.",
-          "The hardest truth in business is that more hustle rarely buys back your life.",
-          "Nobody reaches the end of their life wishing they stared at a laptop longer.",
-          "We traded a forty hour work week for an eighty hour obsession and called it freedom."
+          "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day.",
+          "The biggest lie in the creator economy is that more screen time equals more freedom.",
+          "Nobody warns you about the guilt you feel when you step outside while your laptop is open inside.",
+          "Most people do not run an online business. Their online business runs them.",
+          "If your business stops the second you close your laptop, you bought yourself a high stress job."
         ],
         "talking_points": [
-          "Start by looking directly at the camera and stating the quiet truth: most people are building a cage, not freedom.",
-          "Point out how easy it is to fall into the trap of sixty hour weeks just to impress strangers on the internet.",
-          "Acknowledge the lie we tell ourselves: just one more milestone and then I will finally take a break.",
-          "Share the reality that your business should serve your life, not consume every quiet hour you have.",
-          "Explain that the entire point of smart systems and automation is simple: build online so you can live offline.",
-          "Remind them that real wealth is being able to step away, grab coffee with someone you love, and leave the phone behind.",
-          "State the clear alternative: set up engines that do the heavy lifting once, then step back into the field.",
-          "Close with a quiet, grounded call to action to message or comment to see how FieldWork helps you step away from the desk."
+          "Most of us started building online because we wanted control over our days and real freedom.",
+          "Within six months, you look up and realize you are checking notifications at dinner and missing the sunset.",
+          "You traded one boss for a thousand tiny micro tasks that keep you chained to a desk all weekend.",
+          "The shift happens when you stop confusing being busy with building real leverage.",
+          "You do not need to work sixty hours a week if you set up the right engines on the front end.",
+          "Use smart automation and simple AI workflows to handle the repetitive delivery, follow ups, and admin.",
+          "Build the foundation once so your business continues running while you go on a hike or spend time with your family.",
+          "The real goal has always been simple: build online so you can actually live offline.",
+          "If you want to install these engines into your business this month, drop the word FIELD below."
         ],
-        "body_copy": "Most people are not building a business. They are building a cage. We leave a job to get our time back, and three years later we find ourselves working sixteen hours a day, checking Slack at dinner, and calling it freedom. The trap is convincing yourself that just one more launch, one more milestone, or one more client will fix it. It will not. If your business depends on your manual effort every single hour of the day, you do not own an enterprise. You own an expensive trap. The real goal is simple. Build your engines online so you can live your life offline. Automate the friction, clarify your offer, and set up systems that run smoothly while you are out on a trail, sitting with your kids, or just drinking coffee in the sun. You do not need to work eighty hours a week to be legitimate. You just need a system that respects your time. If you want to see how we build this inside FieldWork, leave a comment below and I will send you the details.",
+        "body_copy": "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day. Most of us started building an online business because we wanted our time back. We wanted Tuesday mornings free. We wanted to be present with our families without checking our pockets every two minutes. But without realizing it, most operators build themselves a cage. You trade one boss for a mountain of manual tasks, and suddenly you feel guilty every time you step away from your desk. That is not freedom. That is just an unpaid overtime shift you gave yourself. The fix is not working harder. The fix is leverage. When you use simple automation and AI engines to handle your delivery, lead flow, and daily admin, the machine runs whether you are sitting at the desk or standing in the woods. Build the system once. Build online so you can actually live offline. If you are ready to get your time back and build a business that serves your life, comment FIELD below and I will send you the breakdown.",
         "script": [
-          "Hook: Expose the reality of building a cage instead of a business.",
-          "Callout: The trap of thinking one more milestone buys freedom.",
-          "The Principle: A business should buy your time back, not consume it.",
-          "The Solution: Build smart engines online to buy your life back offline.",
-          "CTA: Simple invite to see the FieldWork framework."
+          "Call out the trap of working longer hours for fake freedom.",
+          "Identify the emotional pain of being chained to the screen.",
+          "Explain the core error: confusing busywork with real business leverage.",
+          "Introduce the solution: setting up automated engines on the front end.",
+          "Deliver the rally cry: build online to live offline.",
+          "Simple call to action to comment FIELD for the system."
         ],
         "guidance": [
-          "Film in a natural, earthy setting like an outdoor patio, porch, or workshop with natural lighting.",
-          "Keep camera movement calm, either locked on a tripod or a subtle handheld shot at eye level.",
-          "Use single word on-screen text for the opening hook: REAL.",
-          "End the reel on a quiet outdoor b-roll shot of walking away from the desk into nature."
+          "Film outside in natural lighting, like on a porch, backyard trail, or tailgate, holding coffee.",
+          "Keep camera movement handheld and steady at chest level to maintain an intimate, honest conversation tone.",
+          "Use clean, bold sans-serif text on screen for the opening hook line: Real.",
+          "Keep the pacing measured, grounded, and quiet rather than fast-paced hype.",
+          "Include a single pinned comment detailing what is inside FieldWork when people comment FIELD."
         ],
         "belief_tags": [
           "B",
@@ -578,83 +579,109 @@
         "hook": "Share this with a single father who needs this",
         "creator": "willgirone",
         "engagement": 849,
-        "outlier_ratio": 31.0,
+        "outlier_ratio": 31.28,
         "priority_score": 99,
-        "framework": "Targeted Share Callout and Vulnerable Reassurance",
+        "framework": "Vulnerable direct-address permission slip",
         "wpm": null,
         "duration": 231.833,
         "url": "https://www.instagram.com/p/DbcdoiuQhU2/",
         "date": "2026-07-31T05:02:25.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "Choosing Your Life Over The Grind",
-        "angle": "Christian speaks directly to founders and experts who feel intense guilt stepping away from their laptops, reminding them that building online exists to fund living offline, not to steal their presence from the people they love.",
+        "headline": "Choosing Family Over The Hustle Trap",
+        "angle": "Christian addresses founders and parents torn between growing their business and being present with their family, proving that smart systems exist to let you choose your life without killing your revenue.",
         "hooks": [
-          "Send this to a founder who feels guilty every time they step away from their desk.",
-          "Share this with an entrepreneur who is quietly burning out trying to be present at home.",
-          "Send this to someone building a business who feels like they are failing their family.",
-          "Share this with a coach or expert who feels chained to their laptop right now.",
-          "Send this to a business owner who needs permission to shut the screen today."
+          "Share this with a founder who feels guilty every time they step away from their desk.",
+          "Share this with a parent trying to build a business without missing their kids growing up.",
+          "You can build a wildly successful business and still be home for dinner every single night.",
+          "If you feel like stepping away from work means you are falling behind, listen to this.",
+          "Send this to an entrepreneur who feels torn between their company and their family."
         ],
         "talking_points": [
-          "Send this to a founder who feels guilty every time they step away from their laptop.",
-          "You can build a profitable business and still be completely present for dinner tonight.",
-          "I know how heavy it feels when hustle culture tells you that taking an afternoon off means you are falling behind your competitors.",
-          "The internet will tell you to grind eighty hours a week and sacrifice every hobby, relationship, and trail run.",
-          "Nobody at the end of their life wishes they answered more Slack messages or posted more content.",
-          "They remember that you were there on the sidelines, at the kitchen table, and out in the woods with them.",
-          "That is the whole reason we build with AI and automated systems in the first place, so the engine runs quietly while you go live.",
-          "I want to be living proof that you can choose your life first and still build a company that thrives long term.",
-          "If you want to build a business that buys your time back instead of stealing it, drop the word FIELD below."
+          "Share this with a founder or parent who feels constantly torn between work and home.",
+          "I know the quiet guilt of closing your laptop while feeling like you are falling behind everyone else in your industry.",
+          "The internet preaches that if you are not grinding fourteen hours a day, someone else will outwork you and take your lunch.",
+          "They make you feel like taking an afternoon off to be with your family is a professional weakness.",
+          "Your kids will never care about your quarterly revenue, your follower count, or how fast you cleared your inbox.",
+          "They will only remember whether you looked up from your screen and actually showed up for them.",
+          "This tension is the entire reason we built FieldWork.",
+          "We use AI and lean automation to build engines that run in the background, so your business stays solid while you are offline.",
+          "You do not have to sacrifice your family on the altar of entrepreneurship to build something that lasts."
         ],
-        "body_copy": "Send this to a founder who feels guilty every time they step away from their desk. You can build a deeply successful business and still be the present partner, parent, or friend you want to be. I know how heavy it feels in these moments. The internet constantly tells you that if you are not grinding around the clock, you are losing to someone with more capital and more followers. It makes you feel like taking an afternoon off is costing you your future. But nobody who loves you will ever care about your follower count or your revenue milestones. They will remember that you shut the laptop and showed up. This is why we build online, so we can live offline. When you set up the right systems and use smart automation, your business works for you while you are out living. You do not have to sacrifice your life to keep the lights on. If you are ready to build an engine that buys back your time, comment FIELD and let us get to work.",
+        "body_copy": "Share this with a founder who feels guilty every time they step away from their desk. You have everything you need right now to build a successful business while being fully present for the people you love. I know the quiet guilt of closing the laptop to play with your kids while your brain whispers that you are falling behind. The internet loves to preach that unless you are sacrificing everything for the hustle, you will lose to the competition. But nobody at your funeral is going to talk about your revenue peaks or your follower count. Your kids will only remember if you showed up. This is why we focus on building online so you can live offline. When you set up the right systems and let automation handle the heavy lifting, your business runs while you are out making memories. You do not have to pick between being an ambitious operator and being an attentive parent. You can build something that lasts without missing the life you are working for in the first place.",
         "script": [
-          "Beat 1: Direct callout to guilty, overworked founders.",
-          "Beat 2: Permission and validation that presence and success can coexist.",
-          "Beat 3: Exposing the toxic comparison trap of hustle culture.",
-          "Beat 4: What people actually remember versus empty business metrics.",
-          "Beat 5: The FieldWork ethos of using systems to live offline.",
-          "Beat 6: Clear, grounded call to action to comment FIELD."
+          "Call out the founder or parent feeling guilty about stepping away from work.",
+          "Acknowledge the toxic hustle culture pressure to constantly grind.",
+          "Reframe what truly matters: your kids will only remember your presence.",
+          "Introduce the solution: smart systems and automation that protect your time.",
+          "Deliver the core FieldWork rally cry: build online to live offline."
         ],
         "guidance": [
-          "Film handheld in a natural, outdoor setting like a porch, a quiet trail, or near a campfire to visually reinforce the offline lifestyle.",
-          "Keep eye contact steady with the lens and speak at an unhurried, conversational pace rather than high energy creator delivery.",
-          "Display simple on-screen text for the first sentence: Send this to a founder who feels guilty stepping away.",
-          "Use warm, natural lighting with zero studio polish to make the message feel raw and honest.",
-          "End with a pinned comment directing viewers to comment FIELD for the blueprint."
+          "Film handheld or seated outdoors with a natural, grounded backdrop like a porch, truck bed, or open yard.",
+          "Keep eye contact steady and tone warm and reassuring, speaking like an older brother who has walked this road.",
+          "Use minimal, clean caption styling with no flashy animations to maintain the sincere, campfire mood.",
+          "Keep the call to action soft and focused on saving or sharing the video with someone struggling with burnout."
         ],
         "belief_tags": [
           "I",
-          "F"
+          "E2"
         ]
       },
       {
         "hook": "Comment WATCH and I\u2019ll send you the full breakdown where I explain the 7 behavio",
         "creator": "matthgray",
         "engagement": 7429,
-        "outlier_ratio": 21.06,
+        "outlier_ratio": 21.02,
         "priority_score": 99,
-        "framework": "Curiosity Gap",
+        "framework": "Keyword Comment Resource Giveaway",
         "wpm": null,
         "duration": 60.101768,
         "url": "https://www.instagram.com/p/DcOadTMRg9f/",
         "date": "2026-08-19T14:40:41.000Z",
         "thumbnail": "",
         "media_type": "reel",
-        "headline": "",
-        "angle": "",
-        "hooks": [],
-        "talking_points": [],
-        "body_copy": "",
-        "script": [],
-        "guidance": [],
-        "belief_tags": []
+        "headline": "The Seven Systems That Buy Back Time",
+        "angle": "Christian offers a full breakdown of the seven business engines founders need to automate so they can step away from the screen and get back outside.",
+        "hooks": [
+          "Comment OFFLINE and I will send you the full breakdown where I explain the 7 systems that let you run a business from the trail.",
+          "Comment ENGINES and I will send you the complete guide to the 7 automations that buy back twenty hours every week.",
+          "Comment FIELD and I will send you the breakdown covering the 7 workflows that keep your business running without you at a desk.",
+          "Comment FREEDOM and I will send you the exact breakdown of the 7 business engines that let you live offline.",
+          "Comment SYSTEM and I will send you the step by step blueprint showing the 7 AI workflows we build inside FieldWork."
+        ],
+        "talking_points": [
+          "Most founders start a business to buy freedom, but end up building an unpaid desk job that demands their attention all day.",
+          "You do not need to work eighty hours a week to grow, you just need clear systems handling the heavy lifting.",
+          "Over the last year, we isolated the exact seven automations that handle client acquisition, onboarding, and fulfillment without human bottlenecks.",
+          "These are not complicated tech stacks or hype-filled growth hacks, but quiet engines built to protect your daylight.",
+          "Once these seven pieces are running, the business collects revenue and serves clients while you are out on the water or in the woods.",
+          "I documented every single system, how we connect them with AI, and the exact software tools we use.",
+          "Comment OFFLINE below and I will send you the complete breakdown directly to your inbox so you can build them yourself."
+        ],
+        "body_copy": "Most founders start a business to buy their time back, but they wake up three years later chained to a screen. You do not need to work eighty hours a week to run a serious business. You just need the right systems doing the heavy lifting for you. We isolated the exact seven automations that handle lead generation, onboarding, and daily operations without you sitting at a desk. These are not complicated tech stacks or growth hacks. They are simple, quiet engines built with basic tools and AI that keep your business running reliably in the background. When these seven pieces are locked in, your business generates revenue and serves clients while you are out hiking, cooking dinner, or hanging out with your kids. We put together a complete video breakdown showing how each engine works and how you can wire them up yourself. Comment OFFLINE below, and I will send the entire training straight to your inbox.",
+        "script": [
+          "Call out the trap of building a business that steals your freedom.",
+          "Introduce the alternative: seven quiet systems that do the heavy lifting.",
+          "Explain what the systems do without tech overwhelm.",
+          "Paint the picture of living offline while the business runs.",
+          "Call to action: comment the trigger word to get the breakdown."
+        ],
+        "guidance": [
+          "Film handheld while walking outside on a trail or leaning against a porch rail, keeping the visual grounded and calm.",
+          "Keep eye contact with the lens and speak at an unhurried, campfire pace rather than fast-talking influencer speed.",
+          "Overlay clean bold text on screen displaying the trigger keyword: Comment OFFLINE.",
+          "Cut immediately to a brief shot of your laptop showing the simple system map before cutting back to your face for the call to action."
+        ],
+        "belief_tags": [
+          "B",
+          "F"
+        ]
       },
       {
         "hook": "peace comes from focusing on what you can control.",
         "creator": "matthgray",
         "engagement": 7853,
-        "outlier_ratio": 19.43,
+        "outlier_ratio": 19.4,
         "priority_score": 99,
         "framework": "Pattern Interrupt",
         "wpm": null,
@@ -676,7 +703,7 @@
         "hook": "start building your personal brand before is too late.",
         "creator": "matthgray",
         "engagement": 8174,
-        "outlier_ratio": 17.96,
+        "outlier_ratio": 17.92,
         "priority_score": 99,
         "framework": "Before/After",
         "wpm": null,
@@ -720,7 +747,7 @@
         "hook": "Let\u2019s get a few things clear\u2026",
         "creator": "willgirone",
         "engagement": 229,
-        "outlier_ratio": 12.92,
+        "outlier_ratio": 13.04,
         "priority_score": 99,
         "framework": "Pattern Interrupt",
         "wpm": null,
@@ -786,8 +813,8 @@
         "hook": "I used to be super ashamed to show where I lived ",
         "creator": "willgirone",
         "engagement": 274,
-        "outlier_ratio": 7.35,
-        "priority_score": 73.5,
+        "outlier_ratio": 7.41,
+        "priority_score": 74.1,
         "framework": "Before/After",
         "wpm": null,
         "duration": 175.309,
@@ -871,517 +898,564 @@
         "belief_tags": []
       }
     ],
-    "total": 303
+    "total": 298
   },
   "pipeline": {
-    "reels_analyzed": 2089,
-    "outliers_found": 303,
+    "reels_analyzed": 2074,
+    "outliers_found": 298,
     "creators_monitored": 7,
     "recommendations": 50
   },
   "suggested_content": {
     "ideas": [
       {
-        "title": "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion.",
-        "headline": "A Tuesday Campfire Beats Corporate Prestige",
-        "angle": "Christian contrasts the quiet reality of making coffee over a camp stove on a Tuesday morning against the conventional flex of working sixty hours a week in an office. The tech and automations we build online exist solely to buy back that exact Tuesday.",
+        "title": "A simple business run from a campfire beats any high rise corner office.",
+        "headline": "A Simple Life Beats Desk Chained Success",
+        "angle": "Contrast the quiet freedom of running a simple automated business from the outdoors against the hollow prestige of grinding sixty hours a week in a high rise office.",
         "hooks": [
-          "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion.",
-          "Catching wild trout in the middle of a workday beats sitting in back-to-back Zoom meetings.",
-          "Cooking lunch over hot coals two hours from cell service beats any seven-figure hustle culture flex.",
-          "A quiet afternoon in the woods with your kids beats working sixty hours a week for a fancy title.",
-          "Sitting by a river with no unread notifications beats every corner office on earth."
+          "A simple business run from a campfire beats any high rise corner office.",
+          "Making your living outside with zero unread slacks beats a six figure corporate salary every single day.",
+          "A quiet morning on the trail while your systems run beats any busy calendar full of back to back meetings.",
+          "Building an online engine that lets you fish on a Tuesday beats any modern status symbol.",
+          "Waking up without an alarm in the middle of nowhere beats any corner office in the city."
         ],
         "talking_points": [
-          "A simple lunch cooked over an open fire in the middle of the week beats any fancy steakhouse meeting.",
-          "Most founders started their business to get free, but ended up building themselves a windowless prison.",
-          "They traded a corporate boss for fifty client emergencies and a calendar full of busywork.",
-          "The entire goal of modern technology is not to keep you glued to a glowing rectangle until midnight.",
-          "We use AI and smart automation to run our client acquisition and delivery engines quietly in the background.",
-          "You build the machine once, you test the gears, and then you step away from the keyboard.",
-          "That is the whole philosophy behind FieldWork: build your systems online so you can spend your days offline.",
-          "If your business cannot survive you taking a Tuesday off to head into the trees, you built a job, not an engine.",
-          "Comment FIELDWORK below and I will send you the blueprint we use to automate the grind and buy your weeks back."
+          "Most people are convinced that success has to look like sixty hour work weeks, endless meetings, and a shiny office.",
+          "We traded our time for titles and called it winning, but you end up chained to a laptop eight hours a day.",
+          "I took a different path, and I built systems that run in the background so I could step away from the screen.",
+          "A lean online business powered by simple automations lets you make a great living while spending your afternoons outside.",
+          "You do not need fifty employees, endless software subscriptions, or a calendar booked solid from sunrise to sunset.",
+          "You just need one clear offer, an engine that handles the delivery, and the discipline to close the laptop.",
+          "The real flex is not how busy you look, it is how much of your day belongs entirely to you.",
+          "If you want to build an online business that actually buys your freedom back, comment FIELDWORK and I will send you the breakdown."
         ],
-        "body_copy": "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion. Most people start an online business chasing freedom. Then two years later, they find themselves chained to a desk, answering Slack messages at midnight, wondering why they feel more trapped than they did in corporate. That is the hustle trap. You traded one boss for a calendar full of friction. The entire point of using AI and automation today is not to do more busywork. It is to build quiet engines that handle your lead generation, your follow-up, and your delivery without requiring your physical heartbeat in the room. When your business runs on smart systems, you do not have to ask permission to pack a bag and disappear into the woods for the afternoon. Build your systems online so you can live your actual life offline. That is what we teach inside FieldWork. Comment FIELDWORK below, and I will send you the complete framework for building an automated business that buys your time back.",
+        "body_copy": "A simple business run from a campfire beats any high rise corner office every day of the week. Most people were sold the idea that success means sixty hour work weeks, fancy titles, and a calendar booked back to back with meetings you hate. But what good is making great money if you are chained to a desk all day? I took a different route. I set up automated systems and a lean offer so the business runs quietly in the background while I spend my days outdoors doing what I actually care about. You do not need fifty employees or endless overhead. You just need one clear skill, an automated engine that handles the busywork, and the discipline to close your laptop when the work is done. The ultimate status symbol is not a corner office. It is having your time back so you can be present with the people and places you love. If you are ready to build online so you can live offline, drop FIELDWORK below and I will send you our complete setup.",
         "script": [
-          "Contrast hook: simple outdoor moment vs corporate status symbol",
-          "Call out the trap of entrepreneurship turning into desk confinement",
-          "Introduce the purpose of AI and automation as time buyback engines",
-          "Explain the core premise of FieldWork: build online, live offline",
-          "Direct call to action to comment for the setup blueprint"
+          "Hook: Outdoor freedom beats corporate status",
+          "Problem: Modern work chains us to desks for empty prestige",
+          "Shift: Automate the engine to buy back your day",
+          "Definition: True success is owning your calendar completely",
+          "Call to action: Comment FIELDWORK for the setup"
         ],
         "guidance": [
-          "Film outdoors near a campfire, a riverbank, or the back of a truck with a camp stove running.",
-          "Use clean, natural ambient audio with the sound of crackling fire or running water in the mix.",
-          "Keep on-screen text minimal and bold, matching the exact wording of the opening hook line.",
-          "Cut to quick B-roll of boiling water on a camp stove or walking through trees to reinforce the offline lifestyle.",
-          "Direct the viewer to comment FIELDWORK in the caption to trigger an automated direct message."
+          "Film outdoors near a fire, tailgate, or trailhead to visually anchor the build online live offline contrast.",
+          "Keep camera framing natural and slightly handheld, speaking directly to the viewer without corporate polish.",
+          "Add bold on-screen text for the first three seconds matching the hook statement.",
+          "Cut in short b-roll clips of packing gear, trail walking, or closing a laptop outside.",
+          "Keep the comment CTA simple and verbal at the very end of the video."
         ],
         "source": "@wadepapenfus",
         "source_url": "https://www.instagram.com/p/Dbng7PezuMk/",
-        "framework": "Experiential Contrast Hook",
+        "framework": "Raw Experience Beats Modern Luxury",
         "belief_tags": [
-          "L",
           "E2"
         ],
         "details": {
-          "Angle": "Christian contrasts the quiet reality of making coffee over a camp stove on a Tuesday morning against the conventional flex of working sixty hours a week in an office. The tech and automations we build online exist solely to buy back that exact Tuesday.",
-          "Source": "@wadepapenfus (283.6x, 5,055,419 plays)",
-          "Hooks": "A cup of black coffee brewed over a campfire on a Tuesday morning beats any boardroom promotion. | Catching wild trout in the middle of a workday beats sitting in back-to-back Zoom meetings. | Cooking lunch over hot coals two hours from cell service beats any seven-figure hustle culture flex.",
-          "Framework": "Experiential Contrast Hook"
+          "Angle": "Contrast the quiet freedom of running a simple automated business from the outdoors against the hollow prestige of grinding sixty hours a week in a high rise office.",
+          "Source": "@wadepapenfus (282.84x, 5,055,419 plays)",
+          "Hooks": "A simple business run from a campfire beats any high rise corner office. | Making your living outside with zero unread slacks beats a six figure corporate salary every single day. | A quiet morning on the trail while your systems run beats any busy calendar full of back to back meetings.",
+          "Framework": "Raw Experience Beats Modern Luxury"
         }
       },
       {
-        "title": "The quiet life your soul actually craves.",
-        "headline": "The Life Your Soul Craves",
-        "angle": "Show Christian in his element outdoors, contrasting the modern trap of desk-bound hustle with the quiet life you actually want to live, showing that the only reason to build smart systems online is so you can spend your days completely offline.",
+        "title": "The quiet morning by the water that your soul actually craves.",
+        "headline": "The Offline Life Your Soul Craves",
+        "angle": "Christian captures the raw, peaceful reality of living outdoors after setting up business systems that run without him. He invites creators and founders to trade desk hustle for real life in the field.",
         "hooks": [
-          "The quiet life your soul actually craves.",
-          "This is what you are actually working toward, whether you realize it yet or not.",
-          "The life you promised yourself before you got trapped behind a desk.",
-          "You do not need a bigger business. You need more days like this.",
-          "The reason I run an online business is simple: so I can completely disappear out here."
+          "The quiet morning by the water that your soul actually craves.",
+          "This is the offline life you were actually built for.",
+          "The version of life where your phone stays in the truck all morning.",
+          "This is what buying your time back actually looks like.",
+          "The simple outdoor life your soul keeps asking for."
         ],
         "talking_points": [
-          "Look around at where you are spending the best hours of your day right now.",
-          "Most founders started their business to buy back freedom, but ended up buying themselves a high-stress prison behind a screen.",
-          "The truth is, your soul does not crave another sixty-hour work week or a slightly bigger dashboard metric.",
-          "It craves fresh air, moving water, early mornings outside, and uninterrupted time with the people you care about most.",
-          "I spent years chained to client calls until I finally realized the game was never about working more.",
-          "The game is building simple AI and automation engines once, so your business delivers while you are completely offline.",
-          "We call it FieldWork: build online so you can live offline.",
-          "If you want to step off the hamster wheel and get back outside where you belong, send me a message with the word FIELD."
+          "Most founders think they crave a bigger company, but what they really crave is an uninterrupted morning outside.",
+          "You did not start your business to live inside a glowing screen ten hours a day.",
+          "The goal is not to hustle forever. The goal is to build your engines once and then step away.",
+          "When you use AI and lean automation properly, your business generates revenue while you are walking a trail or sitting by the water.",
+          "You build online so you can live offline with the people who matter most to you.",
+          "This is not about getting rich quick or lounging on a yacht. It is about reclaiming your actual days.",
+          "If this grounded way of working speaks to you, follow along here as we build FieldWork together."
         ],
-        "body_copy": "Look around at where you spend the best hours of your day. Most of us started a business because we wanted genuine freedom. But somewhere along the way, we built ourselves a high-stress cage made of glowing screens and back-to-back calls. Your soul does not crave a slightly bigger revenue dashboard or another sixty-hour week. It craves quiet mornings outside, fresh air, dirt on your boots, and time with the people you actually love. I spent years trapped at a desk until I realized the real goal was never working more. The goal is to build simple digital engines using automation and AI that run quietly in the background, so your business supports your life instead of consuming it. That is the entire philosophy behind FieldWork: build online so you can truly live offline. You do not need to burn out to build something that lasts. You just need the right engine under the hood. If you are ready to get off the screen and back outside where you belong, drop the word FIELD below and let us get you out there.",
+        "body_copy": "The quiet life outdoors that your soul actually craves. Most people think they want more meetings, bigger teams, and another screen to stare at. But deep down, you just want to put your phone in the truck and spend the morning by the water. You did not start your business to spend your best years trapped inside four walls. The entire point of using AI and simple automations is to build an engine that runs reliably in the background so you can step away. You build online so you can live offline. You build the systems once, and then you get back to the field, back to your craft, and back to the people you love. If this is the way you want to live and work, follow along. Let us build your business to buy back your life.",
         "script": [
-          "Visual call to the outdoor life you actually want",
-          "Identify the desk-bound trap founders fall into",
-          "Reframe true wealth as offline presence and freedom",
-          "Introduce the FieldWork mechanism of AI and automated engines",
-          "Clear low-friction call to action to connect"
+          "Hook: Name the quiet outdoor life your soul craves",
+          "Contrast: Call out the trap of endless screen time and false hustle",
+          "Solution: Use AI and automation to build engines that run without you",
+          "Philosophy: Build online so you can live offline",
+          "CTA: Follow along to build a business that buys back your time"
         ],
         "guidance": [
-          "Film in a stunning, grounded outdoor location like a mountain trail, coastal surf spot, or around a campfire at sunrise.",
-          "Use a relaxed talking-head framing with plenty of atmospheric B-roll cut in: brewing coffee outdoors, tying boots, walking through woods.",
-          "Keep on-screen text clean and minimal with a high-contrast sans-serif font displaying only the hook and the keyword FIELD.",
-          "Deliver the lines in an unhurried, calm tone without energetic internet hype, speaking directly as a trusted peer."
+          "Film outdoors near moving water, a campfire, or on a quiet trail during golden hour.",
+          "Keep camera movement natural, handheld, or static on a rock without fancy transitions.",
+          "Use clean, sans-serif on-screen text for the opening line: The offline life your soul craves.",
+          "B-roll cutaways should feature simple outdoor tasks like brewing coffee on a camp stove or walking an open trail.",
+          "Keep your delivery grounded, calm, and conversational, speaking directly to camera like you are talking to one friend."
         ],
         "source": "@wadepapenfus",
         "source_url": "https://www.instagram.com/p/DeWuAbnCBVU/",
-        "framework": "Aspirational Lifestyle Craving Hook",
+        "framework": "Visceral Identity Craving",
         "belief_tags": [
-          "L",
-          "E2"
+          "E2",
+          "L"
         ],
         "details": {
-          "Angle": "Show Christian in his element outdoors, contrasting the modern trap of desk-bound hustle with the quiet life you actually want to live, showing that the only reason to build smart systems online is so you can spend your days completely offline.",
-          "Source": "@wadepapenfus (256.79x, 4,577,561 plays)",
-          "Hooks": "The quiet life your soul actually craves. | This is what you are actually working toward, whether you realize it yet or not. | The life you promised yourself before you got trapped behind a desk.",
-          "Framework": "Aspirational Lifestyle Craving Hook"
+          "Angle": "Christian captures the raw, peaceful reality of living outdoors after setting up business systems that run without him. He invites creators and founders to trade desk hustle for real life in the field.",
+          "Source": "@wadepapenfus (256.1x, 4,577,561 plays)",
+          "Hooks": "The quiet morning by the water that your soul actually craves. | This is the offline life you were actually built for. | The version of life where your phone stays in the truck all morning.",
+          "Framework": "Visceral Identity Craving"
         }
       },
       {
-        "title": "I finally got the corner office at this tech company.",
-        "headline": "The New Corner Office",
-        "angle": "Christian contrasts the classic high-status desk job with his actual workspace outdoors, showing how simple automation systems buy you the freedom to build online and live offline.",
+        "title": "I managed to book the best corner office in the city today.",
+        "headline": "The Best Corner Office In Town",
+        "angle": "Christian sits on the tailgate of his truck or a rock ledge drinking coffee, claiming he landed the best corner office in town, then explains how automated systems let you trade a desk for open air.",
         "hooks": [
-          "I finally got the corner office at this tech company.",
-          "People ask why I spent ten years building an online business. This is my desk.",
-          "Found the ultimate workstation setup, and it doesn't have a single screen mount.",
-          "They told me climbing the ladder got you the best view in the building.",
-          "My entire company runs while I sit in this conference room."
+          "I managed to book the best corner office in the city today.",
+          "People ask how I afford the rent on an office like this.",
+          "Pretty sure I just got the best desk in the entire building.",
+          "You could not pay me to trade this conference room for a glass tower.",
+          "My calendar said mandatory team meeting, so I booked this view."
         ],
         "talking_points": [
-          "I finally got the corner office at this tech company.",
-          "Ten years ago I thought success meant an ergonomic chair, dual monitors, and twelve hours staring into glass.",
-          "Most founders I talk to trade a forty-hour job for an eighty-hour prison they built with their own hands.",
-          "The turning point for me was realizing your business should serve your life, not the other way around.",
-          "We spent the last few years building simple systems and automations that handle client intake, delivery, and follow-up without me touching them every day.",
-          "You build the engines once so you can step away and return to the field.",
-          "That is the whole heartbeat behind FieldWork: build online, live offline.",
-          "If you want to pull your business out of your inbox and get back to the things that matter, comment FIELD and I will send you the breakdown."
+          "I think I found the best corner office in town, and the monthly rent is zero dollars.",
+          "For years I thought freedom meant grinding eighty hours a week behind dual monitors just to earn one week off a year.",
+          "Most founders build a business that just ends up building a cage around them.",
+          "The turning point came when I stopped trading hours for dollars and started letting automated systems handle the heavy lifting.",
+          "When you use simple AI workflows and dialed-in offers, the business handles delivery and lead flow while you are out here.",
+          "You do not need to quit your craft, you just need systems that buy back your calendar.",
+          "That is the whole philosophy behind FieldWork: build the engine once online so you can live your real life offline.",
+          "If you are tired of being chained to your desk and want your time back, drop the word FIELD below and I will send you the breakdown."
         ],
-        "body_copy": "I finally got the corner office at this tech company. Years ago I genuinely believed success looked like dual monitors, an ergonomic chair, and twelve straight hours staring into glass. Most founders I know fell into the exact same trap. They traded a corporate job for an eighty-hour week they built with their own hands. The real shift happened when I stopped treating hustle like a badge of honor and started treating business like an engine. We spent the last few years setting up simple AI tools and background automations that handle the heavy lifting. The client onboarding runs. The delivery moves forward. The daily operations keep turning without me babysitting a screen every afternoon. That is the whole idea behind FieldWork. You build the engine once, you build it cleanly, and then you step outside and live your actual life. Build online so you can live offline. If you are ready to pull your business out of your inbox and reclaim your calendar, comment FIELD below and I will send you the roadmap.",
+        "body_copy": "I think I managed to land the best corner office in town today. For a long time, I bought into the idea that being a serious entrepreneur meant being glued to a desk twelve hours a day. You tell yourself you are building freedom, but you wake up five years later realizing you just built yourself a very expensive cage. The shift happens when you stop running every manual task yourself. You build online assets and AI-driven systems that run in the background. The leads come in, the client onboarding takes care of itself, and the business actually supports your life instead of consuming it. That is the entire premise of FieldWork. We help operators, coaches, and experts install the systems once so they can unplug and get back out here. You build online so you can live offline. If you have a real skill and you are ready to get your calendar back without burning your revenue to the ground, comment FIELD below and I will send you the blueprint.",
         "script": [
-          "Ironic visual hook showing the outdoor workspace.",
-          "Relatable trap of trading a corporate job for desk prison.",
-          "The core mindset shift toward automated business engines.",
-          "Concrete explanation of what runs without him.",
-          "The FieldWork rally cry of building online to live offline.",
-          "Clear, low-friction comment call to action."
+          "Beat 1: Visual misdirection hook sitting outside claiming it is the best corner office.",
+          "Beat 2: The trap of trading your entire life to sit behind a screen.",
+          "Beat 3: The mindset shift from manual hustle to automated online engines.",
+          "Beat 4: The FieldWork core principle of building online to live offline.",
+          "Beat 5: Direct, low-friction comment CTA to get the system breakdown."
         ],
         "guidance": [
-          "Film on location outdoors, such as the tailgate of a truck, a quiet trailhead, or a campsite with a laptop closed beside you.",
-          "Open with an expansive landscape wide shot, then cut to Christian speaking directly to camera in a calm, relaxed posture.",
-          "On-screen text hook in the first three seconds: I finally got the corner office.",
-          "Keep camera movement natural and audio crisp, with subtle natural outdoor ambience underneath.",
-          "Deliver the CTA naturally toward the lens without raising energy or sounding like an infomercial."
+          "Film on location outdoors: sitting on a tailgate, a camp chair by a fire, or a rock overlook with a thermos in hand.",
+          "Keep the opening frame tight on Christian looking comfortable, then pan slightly to reveal the wide open landscape.",
+          "Use subtle, clean on-screen text for the hook and core takeaways, avoiding flashy mr-beast style captions.",
+          "Deliver the lines in a relaxed, calm speaking tone like you are talking to one friend sitting across from you.",
+          "End the video looking back out at the view as the comment CTA appears on screen."
         ],
         "source": "@wadepapenfus",
         "source_url": "https://www.instagram.com/p/DdzU7OoxLlO/",
-        "framework": "Ironic Context Reframe",
+        "framework": "Ironic Luxury Misdirection",
         "belief_tags": [
-          "L",
           "E2"
         ],
         "details": {
-          "Angle": "Christian contrasts the classic high-status desk job with his actual workspace outdoors, showing how simple automation systems buy you the freedom to build online and live offline.",
-          "Source": "@wadepapenfus (159.82x, 2,849,017 plays)",
-          "Hooks": "I finally got the corner office at this tech company. | People ask why I spent ten years building an online business. This is my desk. | Found the ultimate workstation setup, and it doesn't have a single screen mount.",
-          "Framework": "Ironic Context Reframe"
+          "Angle": "Christian sits on the tailgate of his truck or a rock ledge drinking coffee, claiming he landed the best corner office in town, then explains how automated systems let you trade a desk for open air.",
+          "Source": "@wadepapenfus (159.39x, 2,849,017 plays)",
+          "Hooks": "I managed to book the best corner office in the city today. | People ask how I afford the rent on an office like this. | Pretty sure I just got the best desk in the entire building.",
+          "Framework": "Ironic Luxury Misdirection"
         }
       },
       {
-        "title": "How many hours did you spend behind a screen this week?",
-        "headline": "The Screen Time Audit for Founders",
-        "angle": "Christian asks founders how many hours they spent behind a screen this week, then reveals how simple automations can cut that number in half so they can get outside.",
+        "title": "How long does your client delivery actually take?",
+        "headline": "The Client Delivery Time Test",
+        "angle": "Christian asks founders how long their client delivery takes, then shows how replacing manual touchpoints with simple automated engines gives them their week back without hurting the client experience.",
         "hooks": [
-          "How many hours did you spend behind a screen this week?",
-          "How long does it take you to onboard a single client?",
-          "How many tabs do you have open on your laptop right now?",
-          "How many hours of your week belong to admin instead of your life?",
-          "How long would your business survive if you turned your phone off today?"
+          "How long does your client delivery actually take?",
+          "How many hours did you spend in client inboxes this week?",
+          "How long does it take you to onboard one new client?",
+          "How many hours of your week are tied to manual client check-ins?",
+          "How long is your delivery process from payment to finish?"
         ],
         "talking_points": [
-          "How many hours did you spend behind a screen this week?",
-          "Most founders I talk with say forty, fifty, or even sixty hours, but half of that time is spent on repetitive busywork.",
-          "You are copying data between spreadsheets, answering the exact same client questions, and chasing invoices by hand.",
-          "None of that is why you started this business in the first place.",
-          "With a couple of basic AI automations, you can hand off the intake, the onboarding, and the weekly reporting completely.",
-          "You set the system up once, let the software handle the delivery, and immediately reclaim ten to fifteen hours every single week.",
-          "The goal was never to spend your whole life sitting at a desk answering notifications.",
-          "Build the engine online so you can actually live offline.",
-          "Comment SYSTEM below and I will send you the breakdown of the three automations we use to buy our time back."
+          "Start by asking directly: how long does your client delivery actually take you each week?",
+          "Most founders I talk to quote the Zoom call time, but they forget the prep, the follow-up, the asset sharing, and the endless email ping-pong.",
+          "When you add up the admin friction, a thirty minute call quietly turns into three hours of hidden work.",
+          "If you have five clients, that is fifteen hours lost to tasks a simple system could run for you.",
+          "In FieldWork, the first thing we build is an automated delivery engine using basic AI tools and smart workflows.",
+          "You record your standard guidance once, let automation handle the onboarding assets, and keep your calendar clean.",
+          "Your client gets a faster, sharper experience, and you get fifteen hours back every single week.",
+          "Build the engine once so you can log off and go live your actual life.",
+          "Comment ENGINE below and I will send you the breakdown of how we set this up."
         ],
-        "body_copy": "How many hours did you spend behind a screen this week? Most founders I talk with tell me forty, fifty, or even sixty hours. But when we actually audit where that time went, nearly half of it was eaten up by repetitive admin. You are manually onboarding clients, typing out the same email replies, moving data between spreadsheets, and chasing invoices. None of that is the deep work you actually enjoy doing. With a few simple automations, you can take those manual tasks completely off your plate. You build the engine once, let it run quietly in the background, and immediately buy back ten to fifteen hours every week. The whole point of running an online business is freedom, not spending twelve hours a day glued to a glowing monitor. Build online so you can live offline. If you want to see the exact workflow we use to strip out the busywork and get back outside, comment SYSTEM below and I will send it over.",
+        "body_copy": "How long does your client delivery actually take? Most founders I speak with give me the call time. They say forty minutes once a week. But they forget the calendar coordination, the manual prep notes, the asset links, and the four follow-up emails answering basic logistics. That forty minute call quietly becomes three hours of desk work. Multiply that across six clients, and half your week vanishes into admin tasks that never needed your personal hands. In FieldWork, we fix this by building an automated delivery engine. You map the recurring questions, capture your best assets once, and let simple automation deliver the right resource at the exact moment your client needs it. The client gets an immediate, world-class experience, and you get fifteen hours back on your calendar. You do not need to work eighty hours a week to run an exceptional business. You just need to build the engines that do the heavy lifting for you, so you can close your laptop and get outside. Comment ENGINE below and I will send you the exact workflow.",
         "script": [
-          "Open with the diagnostic question about screen time",
-          "Call out the hidden admin trap founders fall into",
-          "Show how simple automations eliminate the manual busywork",
-          "Reframe the real goal of business as offline freedom",
-          "Call to action to comment for the workflow breakdown"
+          "Open with the direct diagnostic question about delivery time",
+          "Expose the hidden hours founders forget to count",
+          "Show the cumulative cost on weekly freedom",
+          "Introduce the FieldWork automated engine solution",
+          "State the win-win for client quality and personal freedom",
+          "Deliver the clear comment call to action"
         ],
         "guidance": [
-          "Film handheld in a natural outdoor or workshop setting to reinforce the grounded, offline lifestyle.",
-          "Use a clean on-screen text hook that matches the first spoken question word for word.",
-          "Cut quickly between sentences to maintain a steady, relaxed pacing without dead air.",
-          "Add subtle b-roll cuts of closing a laptop or walking outside halfway through the video."
+          "Shoot talking-head style on a back porch, truck tailgate, or workbench with natural daylight to match the grounded FieldWork tone.",
+          "Put the opening question on screen in bold, clean white text during the first two seconds.",
+          "Keep eye contact steady with the lens, speaking at a calm, conversational cadence without frantic pacing.",
+          "Cut to a quick screen capture or clean b-roll clip of closing a laptop when mentioning logging off."
         ],
         "source": "@steveofallstreets",
         "source_url": "https://www.instagram.com/p/Dbosr4VPiqG/",
-        "framework": "Diagnostic Metric Question",
+        "framework": "Single-Question Diagnostic",
         "belief_tags": [
-          "B",
           "F"
         ],
         "details": {
-          "Angle": "Christian asks founders how many hours they spent behind a screen this week, then reveals how simple automations can cut that number in half so they can get outside.",
+          "Angle": "Christian asks founders how long their client delivery takes, then shows how replacing manual touchpoints with simple automated engines gives them their week back without hurting the client experience.",
           "Source": "@steveofallstreets (184.7x, 313,249 plays)",
-          "Hooks": "How many hours did you spend behind a screen this week? | How long does it take you to onboard a single client? | How many tabs do you have open on your laptop right now?",
-          "Framework": "Diagnostic Metric Question"
+          "Hooks": "How long does your client delivery actually take? | How many hours did you spend in client inboxes this week? | How long does it take you to onboard one new client?",
+          "Framework": "Single-Question Diagnostic"
         }
       },
       {
-        "title": "Most people think Greg O'Gallagher just sells workout plans, but look at what is actually running behind the scenes.",
-        "headline": "How Solo Operators Quietly Make Bank",
-        "angle": "Analyze how smart creators build high-margin revenue engines behind the scenes so they can spend their actual days away from the screen.",
+        "title": "Most people think Greg O Gallagher makes his money from fitness workouts, but his real business engine is completely dif",
+        "headline": "The Quiet Million Dollar Solo Model",
+        "angle": "Break down how a high-profile creator runs a lean, automated online business that prints money while keeping their actual working hours tiny. Show how the FieldWork philosophy of building engines once lets someone make bank while living mostly offline.",
         "hooks": [
-          "Most people think Greg O'Gallagher just sells workout plans, but look at what is actually running behind the scenes.",
-          "This creator is quietly pulling in seven figures while spending half his week completely unplugged.",
-          "The reason this business makes bank is not because he works sixty hours a week.",
-          "Here is the exact revenue engine making this creator bank without chaining him to a laptop.",
-          "You see the front facing content, but here is the actual automated machine running in the background."
+          "Most people think Greg O Gallagher makes his money from fitness workouts, but his real business engine is completely different.",
+          "Dan Koe is quietly pulling seven figures a year, and his entire backend runs on three simple assets.",
+          "This creator is making bank every single month, but he barely spends two hours a day on his computer.",
+          "Everyone sees the viral videos, but almost nobody notices the automated machine printing cash behind the scenes.",
+          "How one solo creator built an eight figure empire without hiring an army of employees or living at his desk."
         ],
         "talking_points": [
-          "Most people look at high-earning creators and assume they are glued to their desks twelve hours a day.",
-          "Take someone like Greg O'Gallagher or any sharp solo founder who looks like they have endless free time.",
-          "The secret is not grinding harder; it is the fact that they separated their income from their calendar.",
-          "They set up a simple digital asset once, connected it to an automated delivery system, and let AI handle the heavy lifting.",
-          "When a new person enters their world, the system delivers the value, collects the payment, and runs the onboarding automatically.",
-          "That is how you see them out hiking, traveling, or just living their life while the business continues to grow.",
-          "You do not need a massive team or complicated software stacks to do this for your own expertise.",
-          "Inside FieldWork, we help you build those exact engines once so you can finally get back out into the field.",
-          "Comment ENGINE below and I will send you the breakdown of how we set this up."
+          "Most people see big creators posting lifestyle clips and assume they spend all day grinding out content.",
+          "The truth is, the ones making real bank have built a system where the front end gets attention and the backend runs on autopilot.",
+          "They do not trade hours for dollars, and they definitely do not babysit thirty employees on Slack all day.",
+          "Instead, they build one core digital offer, plug in automated delivery, and use simple AI systems to handle customer onboarding and support.",
+          "Once those engines are set up, content just acts as fuel for a machine that already knows how to convert and fulfill.",
+          "That is the difference between owning an online job that burns you out and owning an online business that buys back your freedom.",
+          "We call this building online so you can live offline, because the goal was never to stare at a screen for sixty hours a week.",
+          "If you want to see the exact blueprint we use inside FieldWork to build this kind of business engine, drop the word FIELD below and I will send it over."
         ],
-        "body_copy": "Most people look at high-earning creators and assume they are trapped at their desks twelve hours a day. Take someone who is clearly making bank while spending half their week outdoors or training. They did not get there by trading more hours for dollars. They did it by separating their calendar from their revenue. Behind the simple videos you see on your feed is a quiet automated engine. They packaged their expertise into a clear digital offer once. Then they plugged in smart automation to handle the onboarding, the delivery, and the follow up without lifting a finger. That means when revenue hits their account, they are usually out on a trail or having dinner with their family, not putting out fires behind a screen. You do not need a twenty person team or complicated software to pull this off. You just need to build the right foundation once so the business runs while you live your life. If you want to see the exact blueprint we use inside FieldWork to set up these automated engines, comment ENGINE below and I will send over the breakdown.",
+        "body_copy": "Most people see creators making bank and assume they spend sixty hours a week chained to a laptop. But if you look under the hood of the smartest operators, you realize their actual business is shockingly simple. They are not juggling thirty employees, and they are not stuck doing custom delivery for every single client. They built a clean, automated backend once. One sharp offer, one automated onboarding pipeline, and simple AI systems that run support in the background. The content you see on your feed is just fuel for an engine that already works without them. That is the whole secret to building online so you can live offline. You stop building an internet job that traps you, and you start building a digital asset that buys back your time. It means you can make real money, take the afternoon off, go outside, and actually be present with the people you love. If you are ready to build that kind of leveraged engine for your own business, drop the word FIELD in the comments and I will send you the breakdown.",
         "script": [
-          "Challenge the assumption that big revenue requires endless screen time",
-          "Point out high-earning creators who live offline",
-          "Reveal the hidden automated engine doing the heavy lifting",
-          "Explain how simple systems separate income from hours worked",
-          "Present FieldWork as the blueprint to build this once",
-          "Deliver a direct comment keyword call to action"
+          "Hook: Call out the myth of how high-earning creators actually spend their time",
+          "Setup: Reveal the reality of their lean, automated backend systems",
+          "Meat: Explain the three core assets that run without manual labor",
+          "FieldWork philosophy: The contrast between an online job and building online to live offline",
+          "Call to action: Comment FIELD for the backend blueprint"
         ],
         "guidance": [
-          "Film in a casual outdoor setting or natural light workshop holding the phone naturally.",
-          "Add a green screen cutout or screenshot of a creator business structure for visual proof in the first three seconds.",
-          "Keep text overlays minimal, high contrast, and placed in the center reading area.",
-          "End with a clear on-screen prompt showing the word ENGINE in bold white text."
+          "Film in a natural setting like a front porch, a cabin table, or walking on a dirt trail to reinforce the offline lifestyle.",
+          "Use quick on-screen screenshots of simple business architectures, funnel maps, or clean minimalist dashboards when explaining the backend.",
+          "Keep the delivery conversational and grounded, speaking directly into the lens like you are explaining it to a friend across a campfire.",
+          "Place bold, simple text on screen for the hook: How they actually make bank.",
+          "End with a clear, calm prompt to comment FIELD in the comments."
         ],
         "source": "@steveofallstreets",
         "source_url": "https://www.instagram.com/p/Db3a6tuB5NP/",
-        "framework": "Third-party creator revenue teardown",
+        "framework": "Creator Business Breakdown",
         "belief_tags": [
           "B",
           "E"
         ],
         "details": {
-          "Angle": "Analyze how smart creators build high-margin revenue engines behind the scenes so they can spend their actual days away from the screen.",
+          "Angle": "Break down how a high-profile creator runs a lean, automated online business that prints money while keeping their actual working hours tiny. Show how the FieldWork philosophy of building engines once lets someone make bank while living mostly offline.",
           "Source": "@steveofallstreets (156.22x, 264,952 plays)",
-          "Hooks": "Most people think Greg O'Gallagher just sells workout plans, but look at what is actually running behind the scenes. | This creator is quietly pulling in seven figures while spending half his week completely unplugged. | The reason this business makes bank is not because he works sixty hours a week.",
-          "Framework": "Third-party creator revenue teardown"
+          "Hooks": "Most people think Greg O Gallagher makes his money from fitness workouts, but his real business engine is completely different. | Dan Koe is quietly pulling seven figures a year, and his entire backend runs on three simple assets. | This creator is making bank every single month, but he barely spends two hours a day on his computer.",
+          "Framework": "Creator Business Breakdown"
         }
       },
       {
-        "title": "Your three year timer starts today, whether you plan for it or not.",
-        "headline": "Setting a Three Year Freedom Timer",
-        "angle": "Christian frames a three-year timer not as a hustle-till-you-drop sprint, but as the deliberate window to install AI and automation systems so you never have to work behind a screen full time again.",
+        "title": "The three year timer starts today.",
+        "headline": "The Three Year Freedom Clock",
+        "angle": "Christian sets a three year timer on building automated business engines that fully buy back his time, challenging founders to stop trading decades for a desk.",
         "hooks": [
-          "Your three year timer starts today, whether you plan for it or not.",
-          "If you give me three years of smart builds, you get the rest of your life back.",
-          "Three year countdown starts now. Here is the exact roadmap out from behind the desk.",
-          "Most people spend forty years renting their time. We are setting a three year clock instead.",
-          "A three year timer to fully automate your knowledge business begins the moment you decide."
+          "The three year timer starts today.",
+          "Give yourself three years to never sit in an office again.",
+          "My three year freedom clock officially starts right now.",
+          "Most people give forty years to a desk. I am taking three.",
+          "The three year timer to complete offline freedom starts today."
         ],
         "talking_points": [
-          "Most people spend forty years chained to a laptop because they never set an expiration date on their grind.",
-          "If you do not put a timeline on when your business must run without you, the default answer is never.",
-          "Here is the rule we live by: give yourself a three year runway to build the engine once.",
-          "Year one is about packaging your expertise and turning messy manual tasks into clean systems.",
-          "Year two is handing those systems over to lightweight AI and simple automations that run while you sleep.",
-          "Year three is stepping out of the day to day operations completely and returning to the real world.",
-          "You do not need an eighty hour work week to do this, you just need clear boundaries and the right leverage.",
-          "Build your engine online so you can spend the rest of your days offline doing what matters.",
-          "If you want the framework we use to install these systems inside FieldWork, drop a comment below and I will send you the breakdown."
+          "The three year timer starts right now.",
+          "Most people sign up for a forty year plan without even realizing it.",
+          "They trade forty hours every week just to spend their best years looking at a screen under fluorescent lighting.",
+          "I am setting a hard clock on a completely different model.",
+          "Three years to build clean, automated online engines using AI that do the heavy lifting while you live your life.",
+          "Not to build an empire that keeps you trapped on your phone all weekend.",
+          "The goal is simple: build online so you can live offline.",
+          "Set up the systems once, put the operations on auto, and get back out into the field with your family.",
+          "If you want to run this three year sprint with me inside FieldWork, drop the word TIMER below."
         ],
-        "body_copy": "Your three year timer starts today, whether you plan for it or not. Most founders spend decades chained to a desk simply because they never set an expiration date on trading time for money. If you do not decide when your business must run without your daily presence, the default answer is never. That is why we run on a three year clock. Year one is about packaging what you know and cleaning up the manual chaos. Year two is letting AI and smart automations handle the delivery, the follow-ups, and the pipeline. Year three is when you quietly step out of the daily machine and spend your days back out in the field. You do not need to burn out to build something that lasts. You just need to build the engine once so it buys your hours back for good. Build online, live offline. If you want the blueprint we use inside FieldWork to set your own timer, comment TIMER below and I will send it over.",
+        "body_copy": "The three year timer starts right now. Most people silently agree to a forty year sentence without realizing it. They trade forty hours every single week, spending their sharpest years staring into a glass screen under office lights. I am putting a hard clock on a different path. Three years to build clean, automated online systems with AI that handle the grind while you actually live your life. This is not about building some massive hustle machine that chains you to Slack all weekend. The entire point is to build online so you can live offline. You set up the engine once, you let the automation work the night shift, and you buy your daylight hours back. Spend that time on trails, with your kids, or working with your hands outside. Forty years is too long to wait to live. If you want to start your own clock, comment TIMER and I will share how we build this inside FieldWork.",
         "script": [
-          "Declare the reality of the three year clock",
-          "Call out the trap of working without an expiration date",
-          "Break down years one, two, and three step by step",
-          "Reinforce the philosophy of building once to live offline",
-          "Call to action to get the FieldWork framework"
+          "Beat 1: Declare the three year countdown clock.",
+          "Beat 2: Contrast it against the standard forty year career trap.",
+          "Beat 3: Introduce the automated business model built with AI.",
+          "Beat 4: State the core philosophy of building online to live offline.",
+          "Beat 5: Call to action to start the timer together."
         ],
         "guidance": [
-          "Film handheld or on a tripod in an outdoor setting like a porch, trail, or workshop to reinforce the offline lifestyle.",
-          "Put large, clean text on screen for the opening hook: '3-year timer starts now' to mirror the viral format.",
-          "Keep pacing deliberate, calm, and grounded, avoiding rapid-fire hype or aggressive cuts.",
-          "Cut to quick B-roll clips of packing a bag, closing a laptop, or walking outdoors during the breakdown of year three."
+          "Film outside in natural morning light, maybe sitting on the tailgate of a truck or by a quiet trailhead with no tech visible.",
+          "Keep the opening shot static with bold, clean text on screen reading 3YR TIMER STARTS NOW.",
+          "Use subtle b-roll cuts showing life away from screens like walking dogs, campfires, or trail running.",
+          "Deliver the script with calm, steady eye contact, speaking like an older brother rather than a hype creator.",
+          "Add a pinned comment repeating the keyword TIMER to trigger automated DM delivery of the FieldWork overview."
         ],
         "source": "@steveofallstreets",
         "source_url": "https://www.instagram.com/p/DdzT-V2NXXY/",
-        "framework": "The Multi-Year Countdown Commitment",
+        "framework": "The Public Countdown Stake",
         "belief_tags": [
-          "B",
-          "F"
+          "B"
         ],
         "details": {
-          "Angle": "Christian frames a three-year timer not as a hustle-till-you-drop sprint, but as the deliberate window to install AI and automation systems so you never have to work behind a screen full time again.",
+          "Angle": "Christian sets a three year timer on building automated business engines that fully buy back his time, challenging founders to stop trading decades for a desk.",
           "Source": "@steveofallstreets (129.96x, 220,409 plays)",
-          "Hooks": "Your three year timer starts today, whether you plan for it or not. | If you give me three years of smart builds, you get the rest of your life back. | Three year countdown starts now. Here is the exact roadmap out from behind the desk.",
-          "Framework": "The Multi-Year Countdown Commitment"
+          "Hooks": "The three year timer starts today. | Give yourself three years to never sit in an office again. | My three year freedom clock officially starts right now.",
+          "Framework": "The Public Countdown Stake"
         }
       },
       {
-        "title": "People think I do not want to build a big business.",
-        "headline": "Why I Refuse to Settle for Hustle",
-        "angle": "Address the misconception that wanting a quiet, offline life means you do not want a wildly profitable business, contrasting a trap business with an automated asset built for freedom.",
+        "title": "People think I don't want to build a big business.",
+        "headline": "Why My Standards For Business Are High",
+        "angle": "Address the misconception that wanting a quiet, offline life means you lack ambition, reframing high operational standards around AI and automation as the only way to protect your freedom.",
         "hooks": [
-          "People think I do not want to build a big business.",
-          "People think I am against making serious money online.",
-          "People think I do not want to scale.",
-          "People think living offline means you lack business ambition.",
-          "People think I stepped back from the hustle because I got lazy."
+          "People think I don't want to build a big business.",
+          "People think living offline means you lack ambition.",
+          "People think I gave up on scaling my company.",
+          "People think working twenty hours a week means you are lazy.",
+          "People think I stepped back because I could not handle the grind."
         ],
         "talking_points": [
-          "People think I do not want to build a big business, but they are completely wrong.",
-          "I want a business that generates high revenue, delivers exceptional results for clients, and grows month after month.",
-          "I also want a quiet calendar, long mornings with my family, and the ability to turn my phone off for three days without anxiety.",
-          "My standards for the model are just very high.",
-          "That is not because I am afraid of work. It is because I have seen what happens when founders build a business that demands their soul just to stay afloat.",
-          "The way you design your business model will dictate your stress levels, your marriage, your presence with your kids, and your health.",
-          "I would rather spend six months building smart AI systems and automated operations than spend the next twenty years chained to an inbox.",
-          "Some decisions are simply too important to rush. Build online, live offline."
+          "People think I do not want to build a serious business. They are wrong.",
+          "I want a business that generates healthy profits, serves people deeply, and gives me complete control over my calendar.",
+          "I want mornings outside, afternoons on the trail, and evenings around a dinner table with the people I love most.",
+          "My standards for how I work are extremely high.",
+          "Not because I think work should be easy, but because I have seen what happens when founders build businesses that trap them.",
+          "The business model you choose will influence your health, your peace of mind, your presence as a parent, and your sanity.",
+          "I would rather spend the time building lean systems and AI engines properly today than spend the next twenty years chained to a glowing screen wishing I had built it differently.",
+          "Some parts of your life are simply too important to sacrifice for a revenue screenshot.",
+          "If you want to build online so you can live offline, drop me a comment and I will share how we build FieldWork."
         ],
-        "body_copy": "People think I do not want to build a big business. They are wrong. I want a business that makes serious money. I want one that solves real problems for great clients, creates true financial security, and grows steadily every single month. I want a calm calendar. I want an empty inbox. I want the freedom to take a Tuesday afternoon off to go surfing or sit by a campfire with my kids without feeling sick about what is breaking behind the scenes. My standards are high. Not because I am afraid of hard work, but because I have seen what happens when people build the wrong vehicle. They create a cage disguised as a company. The business model you choose will influence your peace of mind, your marriage, your health, and your future. Almost everything. I would rather take the time to build smart systems and AI automations upfront than spend decades wishing I had not built myself into a prison. Some things are too important to rush.",
+        "body_copy": "People think I do not want to build a big business. They are wrong. I want a company that prints profit, serves great clients, and lets me log off at two in the afternoon. I want mornings outside, afternoons with dirt on my boots, and evenings fully present with my family without a phone buzzing in my pocket. My standards for my work are high. Not because I am afraid of hard effort, but because I have seen what happens when founders build a business that becomes their prison. The operational model you choose dictates your health, your peace, your marriage, and your relationship with your kids. It dictates almost everything. I would rather take the time to build clean systems, smart automations, and AI workflows upfront than spend the next twenty years chained to an inbox wishing I had chosen differently. You do not have to settle for hustle culture just to earn a great living. Some parts of life are simply too sacred to trade away for a desk. If you are ready to build an online engine that buys back your time, comment FIELDWORK below and let us build it right.",
         "script": [
-          "Beat 1: The misconception (people think I lack ambition).",
-          "Beat 2: The true vision (high revenue paired with true peace and family time).",
-          "Beat 3: High standards explained (not fear of work, but fear of building a cage).",
-          "Beat 4: The stakes (the model dictates your marriage, health, and peace).",
-          "Beat 5: The resolution (take time to build smart systems rather than rush into burnout)."
+          "Beat 1: Challenge the assumption about lacking ambition",
+          "Beat 2: State the true vision of profit paired with real life",
+          "Beat 3: Explain that high standards exist to avoid founder burnout",
+          "Beat 4: Highlight the real stakes on family, health, and peace",
+          "Beat 5: Contrast upfront system building with decades of regret",
+          "Beat 6: Clear low-friction invitation to FieldWork"
         ],
         "guidance": [
-          "Film walking outside in natural light or sitting comfortably on a porch or by a campfire. No sterile studio setup.",
-          "Deliver the lines at a measured, grounded pace with genuine eye contact. Do not rush or use hype-creator cadence.",
-          "Use subtle, minimal text on screen for the first two sentences to stop the scroll.",
-          "Keep background cuts minimal. One continuous take or two natural punch-ins will feel far more authentic than rapid jump cuts."
+          "Film outdoors in natural light, sitting on a porch, tail gate, or camp chair to visually reinforce the offline theme.",
+          "Keep camera framing steady at eye level with zero fast cuts during the first three sentences to build trust.",
+          "Overlay clean white sans-serif text for the first hook line: People think I do not want to build a big business.",
+          "Cut in brief b-roll of closing a laptop, walking a dog outdoors, or stepping onto a trail during the middle section.",
+          "Deliver the final call to action directly to the lens with calm certainty instead of high energy excitement."
         ],
         "source": "@jrp.co",
         "source_url": "https://www.instagram.com/p/DaRjRP_sWVn/",
-        "framework": "Misconception Flip / Standards Manifesto",
+        "framework": "The Misconception Reversal",
         "belief_tags": [
-          "B",
-          "E2"
+          "B"
         ],
         "details": {
-          "Angle": "Address the misconception that wanting a quiet, offline life means you do not want a wildly profitable business, contrasting a trap business with an automated asset built for freedom.",
-          "Source": "@jrp.co (76.13x, 2,814,574 plays)",
-          "Hooks": "People think I do not want to build a big business. | People think I am against making serious money online. | People think I do not want to scale.",
-          "Framework": "Misconception Flip / Standards Manifesto"
+          "Angle": "Address the misconception that wanting a quiet, offline life means you lack ambition, reframing high operational standards around AI and automation as the only way to protect your freedom.",
+          "Source": "@jrp.co (74.43x, 2,814,574 plays)",
+          "Hooks": "People think I don't want to build a big business. | People think living offline means you lack ambition. | People think I gave up on scaling my company.",
+          "Framework": "The Misconception Reversal"
         }
       },
       {
-        "title": "I am completely fine running a business that does not scale to forty employees, and it seems to confuse a lot of people.",
-        "headline": "The Freedom of Choosing Less",
-        "angle": "Christian shares his refusal to chase traditional startup vanity metrics like massive teams and endless work hours, explaining how building simple automated systems lets him walk away from his screen and actually live.",
+        "title": "I am completely fine working twenty hours a week, and it seems to make people angry.",
+        "headline": "I Am Done Chasing More",
+        "angle": "Christian shares that stepping away from the endless hustle to live offline bothers people who equate business success with 80-hour workweeks. He explains how setting up simple systems lets you earn well while spending your days outdoors with the people who matter.",
         "hooks": [
-          "I am completely fine running a business that does not scale to forty employees, and it seems to confuse a lot of people.",
-          "I do not want an eight-figure empire if it means living glued to a chair, and that makes hustle culture furious.",
-          "I am completely fine working three days a week, and it genuinely bothers people who think exhaustion is a badge of honor.",
-          "I turned down the whole hyper-growth playbook to spend more time outside, and some founders treat that like a betrayal.",
-          "I am completely okay building a quieter business, and that seems to make the loudest people angry."
+          "I am completely fine working twenty hours a week, and it seems to make people angry.",
+          "I do not want an eight-figure empire, and that genuinely confuses a lot of founders.",
+          "I am okay closing my laptop at two in the afternoon, and the hustle crowd hates it.",
+          "I chose a quiet life over a giant company, and people keep telling me I am playing small.",
+          "I built a business just to get away from my desk, and it drives workaholics crazy."
         ],
         "talking_points": [
-          "I am completely fine without a massive office, a giant payroll, and eighty-hour workweeks, and I think that makes a lot of people mad.",
-          "Every corner of the internet tells founders they need to grind until midnight and measure their worth by headcount.",
-          "I fell into that trap early on, believing that bigger always meant better, until I realized my calendar owned me completely.",
-          "A few years ago, I decided to build differently using modern AI and tight automations instead of piling on human overhead.",
-          "The goal was never to see how big I could blow up the revenue number just to brag on social media.",
-          "The real goal was buying my time back so I could fish, surf, and be fully present with my family without my phone buzzing.",
-          "When you tell people you built a lean online engine specifically so you could live offline, they sometimes take it as an attack on their hustle.",
-          "It is not an attack, it is just a choice to measure wealth in daylight hours instead of stress.",
-          "If you want to build an online engine that pays you well and leaves you alone, check the link in my bio for FieldWork."
+          "I am totally fine not running an eight-figure empire, and for some reason, that makes a lot of business owners mad.",
+          "Everywhere you look online, people preach that you need a huge team, fancy office space, and fourteen-hour workdays to matter.",
+          "The truth is, I spent years chained to a screen because I bought into that exact lie.",
+          "Eventually I realized I did not want more meetings, more payroll, or more stress. I just wanted my time back.",
+          "So I designed my business backwards, starting with the life I actually wanted in the woods and on the trails.",
+          "By using smart automation and simple AI workflows, you can build reliable systems that run without you babysitting them all day.",
+          "You do not need to work eighty hours a week to make great money and serve your clients well.",
+          "The real goal was never to see how long you can sit in an office chair. It was to build online so you could finally live offline.",
+          "If you are tired of the hustle hamster wheel and want to build a business that buys back your freedom, drop the word FIELD below and let us talk."
         ],
-        "body_copy": "I am completely fine running a business that does not scale to fifty employees, and I think that makes a lot of people mad. The internet constantly preaches hyper-growth. You are told to raise money, hire dozens of people, and wear seventy-hour workweeks like a medal. I tried that route, and all it bought me was a full calendar and zero time outdoors. So I changed direction. I used automation and simple AI workflows to build an online business designed to protect my freedom instead of feeding my ego. It makes great money, but more importantly, it lets me close the laptop at noon to go surf or spend uninterrupted time with my family. Some folks think walking away from the grind means you lack ambition. I think genuine ambition is deciding exactly how much you need, building an engine that delivers it reliably, and spending the rest of your life actually living. If you are ready to build online so you can live offline, drop a comment below or check FieldWork through the link in my profile.",
+        "body_copy": "I am totally fine working twenty hours a week, and for some reason, that makes a lot of people mad. The internet tells you every day that you need to scale to eight figures, manage thirty employees, and grind until midnight to be successful. I bought into that lie for years, and all it gave me was burnout and a permanent view of my desk. Eventually I realized I did not want a bigger empire. I just wanted my life back. So I rebuilt everything around one simple rule: build online, live offline. By using clean automation and simple AI systems, you can deliver incredible work for your clients without babysitting a screen all day. You do not need to sacrifice your mornings, your family, or your time outside just to build a profitable business. The real flex is not how many hours you work. The real flex is having a business that supports your life instead of consuming it. If you have an existing skill and want to automate the back end so you can step away from your desk, comment FIELD below and I will send over the details.",
         "script": [
-          "State contentment with rejecting hyper-scale and address the friction it causes.",
-          "Contrast hustle culture expectations with the burnout they actually produce.",
-          "Introduce the smarter alternative: lean automated systems over overhead.",
-          "Define true wealth as reclaiming daylight and presence with loved ones.",
-          "Offer the FieldWork framework to those who want freedom over vanity."
+          "Challenge the prevailing hustle culture narrative with a calm admission of contentment.",
+          "Expose the burnout trap of chasing scale for the sake of scale.",
+          "Introduce the alternative approach of designing the business around your life.",
+          "Explain how automation and AI create real leverage and buy back time.",
+          "Deliver the core FieldWork philosophy on true wealth.",
+          "Clear, direct call to action to receive program details."
         ],
         "guidance": [
-          "Film outdoors in natural, grounded light like a tailgate, a front porch, or a campfire setting with a simple handheld setup.",
-          "Keep camera eye level, speaking calmly and conversational without manufactured hype or fast pacing.",
-          "Overlay simple, clean text during the opening line to stop scrollers: I am okay without a huge company, and it bothers people.",
-          "Cut to brief b-roll of walking outside, packing gear, or closing a laptop quietly to reinforce the offline lifestyle.",
-          "Keep the verbal CTA quiet and confident, pointing viewers to FieldWork in the bio or comments."
+          "Film in a calm, outdoor environment like a porch, backyard, or campsite with natural light and ambient outdoor sound.",
+          "Use a medium close-up shot looking directly into the lens with a relaxed, grounded posture.",
+          "Keep on-screen captions clean and minimal in plain white font without distracting motion graphics.",
+          "Cut in brief b-roll of closing a laptop, packing a backpack, or walking on a dirt trail.",
+          "Ensure the call to action prompt remains visible on screen during the final five seconds."
         ],
         "source": "@jrp.co",
         "source_url": "https://www.instagram.com/p/DcCS1ZQs2bT/",
-        "framework": "Quiet Defiance",
+        "framework": "Contentment Provocation",
         "belief_tags": [
-          "B",
-          "E2"
+          "L",
+          "I"
         ],
         "details": {
-          "Angle": "Christian shares his refusal to chase traditional startup vanity metrics like massive teams and endless work hours, explaining how building simple automated systems lets him walk away from his screen and actually live.",
-          "Source": "@jrp.co (46.51x, 1,719,340 plays)",
-          "Hooks": "I am completely fine running a business that does not scale to forty employees, and it seems to confuse a lot of people. | I do not want an eight-figure empire if it means living glued to a chair, and that makes hustle culture furious. | I am completely fine working three days a week, and it genuinely bothers people who think exhaustion is a badge of honor.",
-          "Framework": "Quiet Defiance"
+          "Angle": "Christian shares that stepping away from the endless hustle to live offline bothers people who equate business success with 80-hour workweeks. He explains how setting up simple systems lets you earn well while spending your days outdoors with the people who matter.",
+          "Source": "@jrp.co (45.47x, 1,719,340 plays)",
+          "Hooks": "I am completely fine working twenty hours a week, and it seems to make people angry. | I do not want an eight-figure empire, and that genuinely confuses a lot of founders. | I am okay closing my laptop at two in the afternoon, and the hustle crowd hates it.",
+          "Framework": "Contentment Provocation"
         }
       },
       {
-        "title": "Most people are not building a business. They are building a cage.",
-        "headline": "The Silent Cost of Grinding",
-        "angle": "Christian exposes the quiet trap of building a business that takes over your entire life, contrasting performative hustle with true quiet freedom outside.",
+        "title": "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day.",
+        "headline": "The Screen Time Trap Nobody Mentions",
+        "angle": "Call out the irony of starting an online business for freedom only to end up staring at a laptop twelve hours a day, then show how simple systems let you step away.",
         "hooks": [
-          "Most people are not building a business. They are building a cage.",
-          "You won sixteen hours of work today, but you missed the sunset completely.",
-          "The hardest truth in business is that more hustle rarely buys back your life.",
-          "Nobody reaches the end of their life wishing they stared at a laptop longer.",
-          "We traded a forty hour work week for an eighty hour obsession and called it freedom."
+          "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day.",
+          "The biggest lie in the creator economy is that more screen time equals more freedom.",
+          "Nobody warns you about the guilt you feel when you step outside while your laptop is open inside.",
+          "Most people do not run an online business. Their online business runs them.",
+          "If your business stops the second you close your laptop, you bought yourself a high stress job."
         ],
         "talking_points": [
-          "Start by looking directly at the camera and stating the quiet truth: most people are building a cage, not freedom.",
-          "Point out how easy it is to fall into the trap of sixty hour weeks just to impress strangers on the internet.",
-          "Acknowledge the lie we tell ourselves: just one more milestone and then I will finally take a break.",
-          "Share the reality that your business should serve your life, not consume every quiet hour you have.",
-          "Explain that the entire point of smart systems and automation is simple: build online so you can live offline.",
-          "Remind them that real wealth is being able to step away, grab coffee with someone you love, and leave the phone behind.",
-          "State the clear alternative: set up engines that do the heavy lifting once, then step back into the field.",
-          "Close with a quiet, grounded call to action to message or comment to see how FieldWork helps you step away from the desk."
+          "Most of us started building online because we wanted control over our days and real freedom.",
+          "Within six months, you look up and realize you are checking notifications at dinner and missing the sunset.",
+          "You traded one boss for a thousand tiny micro tasks that keep you chained to a desk all weekend.",
+          "The shift happens when you stop confusing being busy with building real leverage.",
+          "You do not need to work sixty hours a week if you set up the right engines on the front end.",
+          "Use smart automation and simple AI workflows to handle the repetitive delivery, follow ups, and admin.",
+          "Build the foundation once so your business continues running while you go on a hike or spend time with your family.",
+          "The real goal has always been simple: build online so you can actually live offline.",
+          "If you want to install these engines into your business this month, drop the word FIELD below."
         ],
-        "body_copy": "Most people are not building a business. They are building a cage. We leave a job to get our time back, and three years later we find ourselves working sixteen hours a day, checking Slack at dinner, and calling it freedom. The trap is convincing yourself that just one more launch, one more milestone, or one more client will fix it. It will not. If your business depends on your manual effort every single hour of the day, you do not own an enterprise. You own an expensive trap. The real goal is simple. Build your engines online so you can live your life offline. Automate the friction, clarify your offer, and set up systems that run smoothly while you are out on a trail, sitting with your kids, or just drinking coffee in the sun. You do not need to work eighty hours a week to be legitimate. You just need a system that respects your time. If you want to see how we build this inside FieldWork, leave a comment below and I will send you the details.",
+        "body_copy": "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day. Most of us started building an online business because we wanted our time back. We wanted Tuesday mornings free. We wanted to be present with our families without checking our pockets every two minutes. But without realizing it, most operators build themselves a cage. You trade one boss for a mountain of manual tasks, and suddenly you feel guilty every time you step away from your desk. That is not freedom. That is just an unpaid overtime shift you gave yourself. The fix is not working harder. The fix is leverage. When you use simple automation and AI engines to handle your delivery, lead flow, and daily admin, the machine runs whether you are sitting at the desk or standing in the woods. Build the system once. Build online so you can actually live offline. If you are ready to get your time back and build a business that serves your life, comment FIELD below and I will send you the breakdown.",
         "script": [
-          "Hook: Expose the reality of building a cage instead of a business.",
-          "Callout: The trap of thinking one more milestone buys freedom.",
-          "The Principle: A business should buy your time back, not consume it.",
-          "The Solution: Build smart engines online to buy your life back offline.",
-          "CTA: Simple invite to see the FieldWork framework."
+          "Call out the trap of working longer hours for fake freedom.",
+          "Identify the emotional pain of being chained to the screen.",
+          "Explain the core error: confusing busywork with real business leverage.",
+          "Introduce the solution: setting up automated engines on the front end.",
+          "Deliver the rally cry: build online to live offline.",
+          "Simple call to action to comment FIELD for the system."
         ],
         "guidance": [
-          "Film in a natural, earthy setting like an outdoor patio, porch, or workshop with natural lighting.",
-          "Keep camera movement calm, either locked on a tripod or a subtle handheld shot at eye level.",
-          "Use single word on-screen text for the opening hook: REAL.",
-          "End the reel on a quiet outdoor b-roll shot of walking away from the desk into nature."
+          "Film outside in natural lighting, like on a porch, backyard trail, or tailgate, holding coffee.",
+          "Keep camera movement handheld and steady at chest level to maintain an intimate, honest conversation tone.",
+          "Use clean, bold sans-serif text on screen for the opening hook line: Real.",
+          "Keep the pacing measured, grounded, and quiet rather than fast-paced hype.",
+          "Include a single pinned comment detailing what is inside FieldWork when people comment FIELD."
         ],
         "source": "@jrp.co",
         "source_url": "https://www.instagram.com/p/DdKux49sa2d/",
-        "framework": "Raw Relatability / Honest Reality Check",
+        "framework": "Raw Relatable Reality Check",
         "belief_tags": [
           "B",
           "I"
         ],
         "details": {
-          "Angle": "Christian exposes the quiet trap of building a business that takes over your entire life, contrasting performative hustle with true quiet freedom outside.",
-          "Source": "@jrp.co (38.58x, 1,426,403 plays)",
-          "Hooks": "Most people are not building a business. They are building a cage. | You won sixteen hours of work today, but you missed the sunset completely. | The hardest truth in business is that more hustle rarely buys back your life.",
-          "Framework": "Raw Relatability / Honest Reality Check"
+          "Angle": "Call out the irony of starting an online business for freedom only to end up staring at a laptop twelve hours a day, then show how simple systems let you step away.",
+          "Source": "@jrp.co (37.72x, 1,426,403 plays)",
+          "Hooks": "You did not quit your job just to stare at a glowing rectangle for fourteen hours a day. | The biggest lie in the creator economy is that more screen time equals more freedom. | Nobody warns you about the guilt you feel when you step outside while your laptop is open inside.",
+          "Framework": "Raw Relatable Reality Check"
         }
       },
       {
-        "title": "Send this to a founder who feels guilty every time they step away from their desk.",
-        "headline": "Choosing Your Life Over The Grind",
-        "angle": "Christian speaks directly to founders and experts who feel intense guilt stepping away from their laptops, reminding them that building online exists to fund living offline, not to steal their presence from the people they love.",
+        "title": "Share this with a founder who feels guilty every time they step away from their desk.",
+        "headline": "Choosing Family Over The Hustle Trap",
+        "angle": "Christian addresses founders and parents torn between growing their business and being present with their family, proving that smart systems exist to let you choose your life without killing your revenue.",
         "hooks": [
-          "Send this to a founder who feels guilty every time they step away from their desk.",
-          "Share this with an entrepreneur who is quietly burning out trying to be present at home.",
-          "Send this to someone building a business who feels like they are failing their family.",
-          "Share this with a coach or expert who feels chained to their laptop right now.",
-          "Send this to a business owner who needs permission to shut the screen today."
+          "Share this with a founder who feels guilty every time they step away from their desk.",
+          "Share this with a parent trying to build a business without missing their kids growing up.",
+          "You can build a wildly successful business and still be home for dinner every single night.",
+          "If you feel like stepping away from work means you are falling behind, listen to this.",
+          "Send this to an entrepreneur who feels torn between their company and their family."
         ],
         "talking_points": [
-          "Send this to a founder who feels guilty every time they step away from their laptop.",
-          "You can build a profitable business and still be completely present for dinner tonight.",
-          "I know how heavy it feels when hustle culture tells you that taking an afternoon off means you are falling behind your competitors.",
-          "The internet will tell you to grind eighty hours a week and sacrifice every hobby, relationship, and trail run.",
-          "Nobody at the end of their life wishes they answered more Slack messages or posted more content.",
-          "They remember that you were there on the sidelines, at the kitchen table, and out in the woods with them.",
-          "That is the whole reason we build with AI and automated systems in the first place, so the engine runs quietly while you go live.",
-          "I want to be living proof that you can choose your life first and still build a company that thrives long term.",
-          "If you want to build a business that buys your time back instead of stealing it, drop the word FIELD below."
+          "Share this with a founder or parent who feels constantly torn between work and home.",
+          "I know the quiet guilt of closing your laptop while feeling like you are falling behind everyone else in your industry.",
+          "The internet preaches that if you are not grinding fourteen hours a day, someone else will outwork you and take your lunch.",
+          "They make you feel like taking an afternoon off to be with your family is a professional weakness.",
+          "Your kids will never care about your quarterly revenue, your follower count, or how fast you cleared your inbox.",
+          "They will only remember whether you looked up from your screen and actually showed up for them.",
+          "This tension is the entire reason we built FieldWork.",
+          "We use AI and lean automation to build engines that run in the background, so your business stays solid while you are offline.",
+          "You do not have to sacrifice your family on the altar of entrepreneurship to build something that lasts."
         ],
-        "body_copy": "Send this to a founder who feels guilty every time they step away from their desk. You can build a deeply successful business and still be the present partner, parent, or friend you want to be. I know how heavy it feels in these moments. The internet constantly tells you that if you are not grinding around the clock, you are losing to someone with more capital and more followers. It makes you feel like taking an afternoon off is costing you your future. But nobody who loves you will ever care about your follower count or your revenue milestones. They will remember that you shut the laptop and showed up. This is why we build online, so we can live offline. When you set up the right systems and use smart automation, your business works for you while you are out living. You do not have to sacrifice your life to keep the lights on. If you are ready to build an engine that buys back your time, comment FIELD and let us get to work.",
+        "body_copy": "Share this with a founder who feels guilty every time they step away from their desk. You have everything you need right now to build a successful business while being fully present for the people you love. I know the quiet guilt of closing the laptop to play with your kids while your brain whispers that you are falling behind. The internet loves to preach that unless you are sacrificing everything for the hustle, you will lose to the competition. But nobody at your funeral is going to talk about your revenue peaks or your follower count. Your kids will only remember if you showed up. This is why we focus on building online so you can live offline. When you set up the right systems and let automation handle the heavy lifting, your business runs while you are out making memories. You do not have to pick between being an ambitious operator and being an attentive parent. You can build something that lasts without missing the life you are working for in the first place.",
         "script": [
-          "Beat 1: Direct callout to guilty, overworked founders.",
-          "Beat 2: Permission and validation that presence and success can coexist.",
-          "Beat 3: Exposing the toxic comparison trap of hustle culture.",
-          "Beat 4: What people actually remember versus empty business metrics.",
-          "Beat 5: The FieldWork ethos of using systems to live offline.",
-          "Beat 6: Clear, grounded call to action to comment FIELD."
+          "Call out the founder or parent feeling guilty about stepping away from work.",
+          "Acknowledge the toxic hustle culture pressure to constantly grind.",
+          "Reframe what truly matters: your kids will only remember your presence.",
+          "Introduce the solution: smart systems and automation that protect your time.",
+          "Deliver the core FieldWork rally cry: build online to live offline."
         ],
         "guidance": [
-          "Film handheld in a natural, outdoor setting like a porch, a quiet trail, or near a campfire to visually reinforce the offline lifestyle.",
-          "Keep eye contact steady with the lens and speak at an unhurried, conversational pace rather than high energy creator delivery.",
-          "Display simple on-screen text for the first sentence: Send this to a founder who feels guilty stepping away.",
-          "Use warm, natural lighting with zero studio polish to make the message feel raw and honest.",
-          "End with a pinned comment directing viewers to comment FIELD for the blueprint."
+          "Film handheld or seated outdoors with a natural, grounded backdrop like a porch, truck bed, or open yard.",
+          "Keep eye contact steady and tone warm and reassuring, speaking like an older brother who has walked this road.",
+          "Use minimal, clean caption styling with no flashy animations to maintain the sincere, campfire mood.",
+          "Keep the call to action soft and focused on saving or sharing the video with someone struggling with burnout."
         ],
         "source": "@willgirone",
         "source_url": "https://www.instagram.com/p/DbcdoiuQhU2/",
-        "framework": "Targeted Share Callout and Vulnerable Reassurance",
+        "framework": "Vulnerable direct-address permission slip",
         "belief_tags": [
           "I",
+          "E2"
+        ],
+        "details": {
+          "Angle": "Christian addresses founders and parents torn between growing their business and being present with their family, proving that smart systems exist to let you choose your life without killing your revenue.",
+          "Source": "@willgirone (31.28x, 16,862 plays)",
+          "Hooks": "Share this with a founder who feels guilty every time they step away from their desk. | Share this with a parent trying to build a business without missing their kids growing up. | You can build a wildly successful business and still be home for dinner every single night.",
+          "Framework": "Vulnerable direct-address permission slip"
+        }
+      },
+      {
+        "title": "Comment OFFLINE and I will send you the full breakdown where I explain the 7 systems that let you run a business from th",
+        "headline": "The Seven Systems That Buy Back Time",
+        "angle": "Christian offers a full breakdown of the seven business engines founders need to automate so they can step away from the screen and get back outside.",
+        "hooks": [
+          "Comment OFFLINE and I will send you the full breakdown where I explain the 7 systems that let you run a business from the trail.",
+          "Comment ENGINES and I will send you the complete guide to the 7 automations that buy back twenty hours every week.",
+          "Comment FIELD and I will send you the breakdown covering the 7 workflows that keep your business running without you at a desk.",
+          "Comment FREEDOM and I will send you the exact breakdown of the 7 business engines that let you live offline.",
+          "Comment SYSTEM and I will send you the step by step blueprint showing the 7 AI workflows we build inside FieldWork."
+        ],
+        "talking_points": [
+          "Most founders start a business to buy freedom, but end up building an unpaid desk job that demands their attention all day.",
+          "You do not need to work eighty hours a week to grow, you just need clear systems handling the heavy lifting.",
+          "Over the last year, we isolated the exact seven automations that handle client acquisition, onboarding, and fulfillment without human bottlenecks.",
+          "These are not complicated tech stacks or hype-filled growth hacks, but quiet engines built to protect your daylight.",
+          "Once these seven pieces are running, the business collects revenue and serves clients while you are out on the water or in the woods.",
+          "I documented every single system, how we connect them with AI, and the exact software tools we use.",
+          "Comment OFFLINE below and I will send you the complete breakdown directly to your inbox so you can build them yourself."
+        ],
+        "body_copy": "Most founders start a business to buy their time back, but they wake up three years later chained to a screen. You do not need to work eighty hours a week to run a serious business. You just need the right systems doing the heavy lifting for you. We isolated the exact seven automations that handle lead generation, onboarding, and daily operations without you sitting at a desk. These are not complicated tech stacks or growth hacks. They are simple, quiet engines built with basic tools and AI that keep your business running reliably in the background. When these seven pieces are locked in, your business generates revenue and serves clients while you are out hiking, cooking dinner, or hanging out with your kids. We put together a complete video breakdown showing how each engine works and how you can wire them up yourself. Comment OFFLINE below, and I will send the entire training straight to your inbox.",
+        "script": [
+          "Call out the trap of building a business that steals your freedom.",
+          "Introduce the alternative: seven quiet systems that do the heavy lifting.",
+          "Explain what the systems do without tech overwhelm.",
+          "Paint the picture of living offline while the business runs.",
+          "Call to action: comment the trigger word to get the breakdown."
+        ],
+        "guidance": [
+          "Film handheld while walking outside on a trail or leaning against a porch rail, keeping the visual grounded and calm.",
+          "Keep eye contact with the lens and speak at an unhurried, campfire pace rather than fast-talking influencer speed.",
+          "Overlay clean bold text on screen displaying the trigger keyword: Comment OFFLINE.",
+          "Cut immediately to a brief shot of your laptop showing the simple system map before cutting back to your face for the call to action."
+        ],
+        "source": "@matthgray",
+        "source_url": "https://www.instagram.com/p/DcOadTMRg9f/",
+        "framework": "Keyword Comment Resource Giveaway",
+        "belief_tags": [
+          "B",
           "F"
         ],
         "details": {
-          "Angle": "Christian speaks directly to founders and experts who feel intense guilt stepping away from their laptops, reminding them that building online exists to fund living offline, not to steal their presence from the people they love.",
-          "Source": "@willgirone (31.0x, 16,862 plays)",
-          "Hooks": "Send this to a founder who feels guilty every time they step away from their desk. | Share this with an entrepreneur who is quietly burning out trying to be present at home. | Send this to someone building a business who feels like they are failing their family.",
-          "Framework": "Targeted Share Callout and Vulnerable Reassurance"
+          "Angle": "Christian offers a full breakdown of the seven business engines founders need to automate so they can step away from the screen and get back outside.",
+          "Source": "@matthgray (21.02x, 150,167 plays)",
+          "Hooks": "Comment OFFLINE and I will send you the full breakdown where I explain the 7 systems that let you run a business from the trail. | Comment ENGINES and I will send you the complete guide to the 7 automations that buy back twenty hours every week. | Comment FIELD and I will send you the breakdown covering the 7 workflows that keep your business running without you at a desk.",
+          "Framework": "Keyword Comment Resource Giveaway"
         }
       }
     ]
@@ -1390,10 +1464,10 @@
     "creators": [
       {
         "username": "jrp.co",
-        "posts": 660,
-        "avg_engagement": 3484,
-        "top_outlier": 76.13,
-        "total_engagement": 2299997,
+        "posts": 651,
+        "avg_engagement": 3513,
+        "top_outlier": 74.43,
+        "total_engagement": 2287512,
         "top_hook": "People think I don\u2019t want to get married.",
         "engagement_history": [
           {
@@ -1450,10 +1524,10 @@
       },
       {
         "username": "wadepapenfus",
-        "posts": 338,
-        "avg_engagement": 4728,
-        "top_outlier": 283.6,
-        "total_engagement": 1598292,
+        "posts": 335,
+        "avg_engagement": 4762,
+        "top_outlier": 282.84,
+        "total_engagement": 1595524,
         "top_hook": "Giant Tuna Cooked Over A Fire On A Deserted Island Beats Any Restaurant \ud83d\udd25\ud83c\udfdd\ufe0f",
         "engagement_history": [
           {
@@ -1510,10 +1584,10 @@
       },
       {
         "username": "tomnoske",
-        "posts": 198,
-        "avg_engagement": 337,
+        "posts": 197,
+        "avg_engagement": 335,
         "top_outlier": 16.32,
-        "total_engagement": 66856,
+        "total_engagement": 66003,
         "top_hook": "Don\u2019t feel bad if chasing your dreams actually requires work.",
         "engagement_history": [
           {
@@ -1630,10 +1704,10 @@
       },
       {
         "username": "matthgray",
-        "posts": 176,
-        "avg_engagement": 325,
-        "top_outlier": 21.06,
-        "total_engagement": 57264,
+        "posts": 175,
+        "avg_engagement": 326,
+        "top_outlier": 21.02,
+        "total_engagement": 57216,
         "top_hook": "Comment WATCH and I\u2019ll send you the full breakdown where I explain the 7 behavio",
         "engagement_history": [
           {
@@ -1750,10 +1824,10 @@
       },
       {
         "username": "willgirone",
-        "posts": 109,
-        "avg_engagement": 30,
-        "top_outlier": 31.0,
-        "total_engagement": 3271,
+        "posts": 108,
+        "avg_engagement": 29,
+        "top_outlier": 31.28,
+        "total_engagement": 3231,
         "top_hook": "Share this with a single father who needs this",
         "engagement_history": [
           {
@@ -1849,8 +1923,8 @@
       },
       {
         "name": "Curiosity Gap",
-        "count": 635,
-        "avg_engagement": 158
+        "count": 634,
+        "avg_engagement": 156
       },
       {
         "name": "Pain Point",
@@ -1888,8 +1962,8 @@
     "duration": [
       {
         "range": "<30s",
-        "count": 43,
-        "avg_engagement": 173
+        "count": 42,
+        "avg_engagement": 157
       },
       {
         "range": "30-45s",
@@ -1916,18 +1990,18 @@
   "library": {
     "content_packs": [],
     "total_packs": 0,
-    "total_scripts": 10,
+    "total_scripts": 11,
     "total_skills": 0
   },
   "period": "last 3 days",
   "summary": {
-    "total_engagement": 4110158,
-    "outlier_count": 303,
-    "strong_outliers": 171,
+    "total_engagement": 4093964,
+    "outlier_count": 298,
+    "strong_outliers": 169,
     "topic_count": 8,
-    "idea_count": 10,
+    "idea_count": 11,
     "creator_count": 7,
     "period": "last 3 days",
-    "outlier_rate": 14.5
+    "outlier_rate": 14.4
   }
 }
