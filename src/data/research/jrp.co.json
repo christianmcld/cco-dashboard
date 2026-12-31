@@ -1,7 +1,7 @@
 {
   "query": "@jrp.co",
   "slug": "jrp.co",
-  "timestamp": "2026-12-28T23:26:52.471949+00:00",
+  "timestamp": "2026-12-31T20:38:29.792044+00:00",
   "social_profiles": {
     "instagram": {
       "handle": "jrp.co",
@@ -17,26 +17,6 @@
     "website": ""
   },
   "viral_posts": [
-    {
-      "hook": "People think I don\u2019t want to get married.",
-      "caption": "People think I don\u2019t want to get married.\n\nThey\u2019re wrong.\n\nI want a wife who\u2019s my best friend. Someone I can trust with my deepest fears, laugh with on the best days, and lean on during the worst ones. I want a peaceful home and a family built on loyalty, honesty, and commitment.\n\nMy standards are high.\n\nNot because I\u2019m looking for perfection, but because I\u2019ve seen what happens when people choose the wrong partner.\n\nThe person you build a life with will influence your peace, your purpose, your children, your future\u2026 almost everything.\n\nI\u2019d rather wait a little longer for the right person than spend decades wishing I hadn\u2019t settled.\n\nSome decisions are simply too important to rush.",
-      "likes": 188631,
-      "comments": 3975,
-      "engagement": 192606,
-      "date": "2026-07-02T02:46:32.000Z",
-      "url": "https://www.instagram.com/p/DaRjRP_sWVn/",
-      "thumbnail": "/research-thumbs/DaRjRP_sWVn.jpg"
-    },
-    {
-      "hook": "You\u2019re dating like you\u2019re on a TV show. What happens when life gets really real?",
-      "caption": "You\u2019re dating like you\u2019re on a TV show. What happens when life gets really real?",
-      "likes": 114897,
-      "comments": 943,
-      "engagement": 115840,
-      "date": "2026-07-01T15:35:33.000Z",
-      "url": "https://www.instagram.com/p/DaQWdyWv8g-/",
-      "thumbnail": "/research-thumbs/DaQWdyWv8g-.jpg"
-    },
     {
       "hook": "I am ok without, and I think that makes a lot of people mad.",
       "caption": "I am ok without, and I think that makes a lot of people mad.",
@@ -118,16 +98,6 @@
       "thumbnail": "/research-thumbs/De_BAgDxCkv.jpg"
     },
     {
-      "hook": "God saw you getting ready to sacrifice everything so he saved you from that relationship. ",
-      "caption": "God saw you getting ready to sacrifice everything so he saved you from that relationship. That\u2019s called mercy.",
-      "likes": 39256,
-      "comments": 681,
-      "engagement": 39937,
-      "date": "2026-07-02T02:07:03.000Z",
-      "url": "https://www.instagram.com/p/DaRevUdsuYF/",
-      "thumbnail": "/research-thumbs/DaRevUdsuYF.jpg"
-    },
-    {
       "hook": "Are you afraid you\u2019ll never meet your person?",
       "caption": "Are you afraid you\u2019ll never meet your person?",
       "likes": 33971,
@@ -136,6 +106,36 @@
       "date": "2026-08-04T15:54:52.000Z",
       "url": "https://www.instagram.com/p/Dbn7m5RAJ7Q/",
       "thumbnail": "/research-thumbs/Dbn7m5RAJ7Q.jpg"
+    },
+    {
+      "hook": "Your success does not in any way impinge on my success and if you don\u2019t understand that I ",
+      "caption": "Your success does not in any way impinge on my success and if you don\u2019t understand that I feel so sorry for you",
+      "likes": 26741,
+      "comments": 426,
+      "engagement": 27167,
+      "date": "2026-10-27T03:21:34.000Z",
+      "url": "https://www.instagram.com/p/De-4N4QunXn/",
+      "thumbnail": ""
+    },
+    {
+      "hook": "How?",
+      "caption": "How?",
+      "likes": 22904,
+      "comments": 291,
+      "engagement": 23195,
+      "date": "2026-09-29T04:41:20.000Z",
+      "url": "https://www.instagram.com/p/Dd27J-qBr6r/",
+      "thumbnail": "/research-thumbs/Dd27J-qBr6r.jpg"
+    },
+    {
+      "hook": "What is meant for you will find you. Whether you like it or not.",
+      "caption": "What is meant for you will find you. Whether you like it or not.",
+      "likes": 22022,
+      "comments": 206,
+      "engagement": 22228,
+      "date": "2026-10-11T00:45:41.000Z",
+      "url": "https://www.instagram.com/p/DeVZtr8MA3R/",
+      "thumbnail": ""
     }
   ],
   "ads": [],
@@ -167,11 +167,11 @@
   ],
   "analysis": {
     "top_hooks": [
-      "People think I don\u2019t want to get married.",
-      "You\u2019re dating like you\u2019re on a TV show. What happens when life gets really real?",
       "I am ok without, and I think that makes a lot of people mad.",
       "Real",
-      "That\u2019s how you know it is really over"
+      "That\u2019s how you know it is really over",
+      "Kai Cenat\u2019s first fashion show was a reminder that attention can get people to look, but o",
+      "People love to rank and create expectations around life stages."
     ],
     "content_themes": [
       "SoberLife",
@@ -181,8 +181,8 @@
       "nycmarathon",
       "runningmotivation"
     ],
-    "best_performing_format": "60-90s",
-    "posting_frequency": "33.4 reels/week",
+    "best_performing_format": "45-60s",
+    "posting_frequency": "32.8 reels/week",
     "ad_strategy_notes": "No Meta ads tracked for this creator yet."
   }
 }
